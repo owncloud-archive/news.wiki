@@ -1,5 +1,3 @@
-Roadmap
--------
 All estimations include unittests
 
 * Referential integrity (delete items and feeds when feed or folder with FK was deleted) ~ **3h**
