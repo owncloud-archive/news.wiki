@@ -10,7 +10,8 @@ UI:
 * Implement autopaging
 * Implement clientside update requests
 * Add relative dates
-
+* Improve algorithm for showing feeds and folders
+* Implement marking items of a folder/feed as read
 
 Backend:
 * Fix updating of feeds
