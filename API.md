@@ -72,3 +72,29 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
     name: "folder name"
 }
 ```
+
+### Feeds
+
+* **GET /feeds**: Returns all feeds 
+* **GET /feeds/{feedId}**: Returns the feed with the id feedId
+* **POST /feeds**: Creates a new feed and returns the feed. Parameters:
+```js
+{
+    url: 'http://path/to/url',
+    folderId: 0 //  id of the parent folder, 0 for root
+}
+```
+
+* **DELETE /feeds/{feedId}**: Deletes a feed with the id feedId and all of its  items
+* **PUT /feeds/{feedId}/move**: Moves a feed with the id feedId into a new folder. Parameters:
+```js
+{
+    folderId: 0, //  id of the parent folder, 0 for root, optional
+}
+```
+* **PUT /feeds/{feedId}/read**: Sets all items of a feed as read. Parameters
+```js
+{
+    highestItemId: 10, //  mark all items read lower than that id, 0 marks all read
+}
+```
