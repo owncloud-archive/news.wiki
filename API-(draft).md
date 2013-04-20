@@ -60,7 +60,7 @@
 
 * **GET /folders**: Returns all folders
 * **GET /folders/{folderId}**: Returns the folder with the id folderId 
-* **POST /folders/create**: Creates a new folder. A JSON object is passed with:
+* **POST /folders**: Creates a new folder. A JSON object is passed with:
 
 ```js
 {
