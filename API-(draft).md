@@ -64,8 +64,8 @@
 
 ```js
 {
-    folderName: "folder name",
-    parentFolderId: 0 //  id of the parent folder, 0 for root
+    name: "folder name",
+    folderId: 0 //  id of the parent folder, 0 for root
 }
 ```
 * **DELETE /folders/{folderId}**: Deletes a folder with the id folderId and all the feeds it contains
@@ -73,7 +73,7 @@
 
 ```js
 {
-    "parentId": 0,
-    "name": "Media"
+    name: "folder name",
+    folderId: 0 //  id of the parent folder, 0 for root
 }
 ```
