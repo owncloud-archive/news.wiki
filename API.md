@@ -111,10 +111,10 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
 }
 ```
 
-* **GET /items/new**: Returns a list with all updated items. Parameters:
+* **GET /items/new**: Returns a list with all updated and new items. Parameters:
 ```js
 {
-    highestItemId: 31, // returns only items newer than this one
+    lastModified: 123231, // returns only items with a lastModified timestamp >= than this one
     type: 1, // the type of the query (Feed: 0, Folder: 1, Starred: 2, All: 3)
     id: 12 // the id of the folder or feed, Use 0 for Starred and All
 }
