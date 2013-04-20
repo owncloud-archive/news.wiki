@@ -43,7 +43,7 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
         "pubDate": 1365602946,
         "body": "<p>Florian Pritz wrote:<\/p>\n<p>Meet netctl..<\/p>",
         "enclosureMime": "audio/ogg",
-        "enclosureLink": "http://link/to.ogg",
+        "enclosureLink": "http:\/\/link\/to.ogg",
         "feedId": 651,
         "status": 2,
         "lastModified": 1366299808,
@@ -81,7 +81,7 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
 * **POST /feeds**: Creates a new feed and returns the feed. Parameters:
 ```js
 {
-    url: 'http://path/to/url',
+    url: 'http:\/\/path\/to\/url',
     folderId: 0 //  id of the parent folder, 0 for root
 }
 ```
