@@ -1,1 +1,1 @@
-[API](API)
+[API](wiki/API)
