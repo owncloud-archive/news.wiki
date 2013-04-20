@@ -1,4 +1,4 @@
-This is still a draft, discussion in #105
+This is still a draft, discussion in [#105](https://github.com/owncloud/news/issues/105)
 
 ## Data structures
 
