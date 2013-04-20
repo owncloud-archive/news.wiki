@@ -42,7 +42,7 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
         "author": "Florian Pritz",
         "pubDate": 1365602946,
         "body": "<p>Florian Pritz wrote:<\/p>\n<p>Meet netctl..<\/p>",
-        "enclosureMime": "audio/ogg",
+        "enclosureMime": "audio\/ogg",
         "enclosureLink": "http:\/\/link\/to.ogg",
         "feedId": 651,
         "status": 2,
