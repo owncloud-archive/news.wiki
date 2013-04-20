@@ -69,7 +69,7 @@
 }
 ```
 * **DELETE /folders/{folderId}**: Deletes a folder with the id folderId and all the feeds it contains
-* **PUT /folders/{folderId}: Updates a folder. A JSON object is passed with:
+* **PUT /folders/{folderId}**: Updates a folder. A JSON object is passed with:
 
 ```js
 {
