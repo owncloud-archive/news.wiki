@@ -1,3 +1,5 @@
+This is still a draft, discussion in #105
+
 ## Data structures
 
 ### Folders
