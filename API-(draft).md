@@ -1,6 +1,18 @@
 # Data structures
 
+## Folders
 
+```js
+[
+    {
+        "parentId": 0,
+        "name": "Media",
+        "userId": "admin",
+        "opened": true,
+        "id":79
+    }, // etc
+]
+```
 
 ## Feeds
 ```js
