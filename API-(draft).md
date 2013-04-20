@@ -1,6 +1,6 @@
-# Data structures
+## Data structures
 
-## Folders
+### Folders
 
 ```js
 [
@@ -14,7 +14,7 @@
 ]
 ```
 
-## Feeds
+### Feeds
 ```js
 [
     {
@@ -33,7 +33,7 @@
 ]
 ```
 
-## Items
+### Items
 ```js
 [
     {
@@ -52,4 +52,29 @@
         "id": 17866
     }, // etc
 ]
+```
+
+## REST
+
+### Folders
+### Folders
+
+**GET /folders**: Returns all folders
+**GET /folders/{folderId}**: Returns the folder with the id folderId 
+**POST /folders/create**: Creates a new folder. A JSON object is passed with:
+
+```js
+{
+    folderName: "folder name",
+    parentFolderId: 0 //  id of the parent folder, 0 for root
+}
+```
+**DELETE /folders/{folderId}**: Deletes a folder with the id folderId and all the feeds it contains
+**PUT /folders/{folderId}: Updates a folder. A JSON object is passed with:
+
+```js
+{
+    "parentId": 0,
+    "name": "Media"
+}
 ```
