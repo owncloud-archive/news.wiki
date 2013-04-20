@@ -58,9 +58,9 @@
 
 ### Folders
 
-**GET /folders**: Returns all folders
-**GET /folders/{folderId}**: Returns the folder with the id folderId 
-**POST /folders/create**: Creates a new folder. A JSON object is passed with:
+* **GET /folders**: Returns all folders
+* **GET /folders/{folderId}**: Returns the folder with the id folderId 
+* **POST /folders/create**: Creates a new folder. A JSON object is passed with:
 
 ```js
 {
@@ -68,8 +68,8 @@
     parentFolderId: 0 //  id of the parent folder, 0 for root
 }
 ```
-**DELETE /folders/{folderId}**: Deletes a folder with the id folderId and all the feeds it contains
-**PUT /folders/{folderId}: Updates a folder. A JSON object is passed with:
+* **DELETE /folders/{folderId}**: Deletes a folder with the id folderId and all the feeds it contains
+* **PUT /folders/{folderId}: Updates a folder. A JSON object is passed with:
 
 ```js
 {
