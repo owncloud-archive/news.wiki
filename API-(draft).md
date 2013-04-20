@@ -7,9 +7,7 @@
     {
         "parentId": 0,
         "name": "Media",
-        "userId": "admin",
-        "opened": true,
-        "id":79
+        "id": 79
     }, // etc
 ]
 ```
@@ -18,8 +16,6 @@
 ```js
 [
     {
-        "userId": "admin",
-        "urlHash": "e8ada04c061ba245b33727dd1c8cb316",
         "url": "http:\/\/www.cyanogenmod.com\/feed",
         "title": "CyanogenMod",
         "faviconLink": "http:\/\/www.cyanogenmod.org\/wp-content\/themes\/cyanogenmod\/images\/favicon.ico",
@@ -37,7 +33,6 @@
 ```js
 [
     {
-        "guidHash": "5f885222559c1e02706c2dd6824920c1",
         "guid": "tag:www.archlinux.org,2013-04-10:\/news\/netctl-is-now-in-core\/",
         "url": "https:\/\/www.archlinux.org\/news\/netctl-is-now-in-core\/",
         "title": "netctl is now in [core]",
@@ -60,7 +55,7 @@
 
 * **GET /folders**: Returns all folders
 * **GET /folders/{folderId}**: Returns the folder with the id folderId 
-* **POST /folders**: Creates a new folder. A JSON object is passed with:
+* **POST /folders**: Creates a new folder. Parameters:
 
 ```js
 {
@@ -68,7 +63,7 @@
 }
 ```
 * **DELETE /folders/{folderId}**: Deletes a folder with the id folderId and all the feeds it contains
-* **PUT /folders/{folderId}**: Updates a folder. A JSON object is passed with:
+* **PUT /folders/{folderId}**: Updates a folder. Parameters:
 
 ```js
 {
