@@ -98,3 +98,29 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
     highestItemId: 10, //  mark all items read lower than that id, 0 marks all read
 }
 ```
+
+### Items
+* **GET /items**: Returns a list with all items. Parameters:
+```js
+{
+    limit: 10, //  the number of items that should be returned
+    offset: 31, // only items lower than this id, 0 for the newest ones
+    type: 1, // the type of the query (Feed: 0, Folder: 1, Starred: 2, All: 3)
+    id: 12 // the id of the folder or feed, Use 0 for Starred and All
+}
+```
+
+* **GET /items/new**: Returns a list with all updated items. Parameters:
+```js
+{
+    highestItemId: 31, // returns only items newer than this one
+    type: 1, // the type of the query (Feed: 0, Folder: 1, Starred: 2, All: 3)
+    id: 12 // the id of the folder or feed, Use 0 for Starred and All
+}
+```
+* **GET /items/{itemId}**: Returns the item with id itemId 
+* **GET /items/starred**: Returns the starred count in JSON format {starred: 5}
+* **PUT /items/{itemId}/read**: Marks the item with id itemId as read
+* **PUT /items/{itemId}/unread**: Marks the item with id itemId as unread
+* **PUT /items/{feedId}/{guidHash}/star**: Marks the item as starred. feedId and guidHash are unique together. guidHash is an md5 hash of the guid
+* **PUT /items/{feedId}/{guidHash}/unstar**: Marks the item as unstarred
