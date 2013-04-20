@@ -119,7 +119,12 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
 }
 ```
 * **GET /items/{itemId}**: Returns the item with id itemId 
-* **GET /items/starred**: Returns the starred count in JSON format {starred: 5}
+* **GET /items/starredcount**: Returns the starred count in JSON format: 
+```js
+{
+    "starred": 5
+}
+```
 * **PUT /items/{itemId}/read**: Marks the item with id itemId as read
 * **PUT /items/{itemId}/unread**: Marks the item with id itemId as unread
 * **PUT /items/{feedId}/{guidHash}/star**: Marks the item as starred. feedId and guidHash are unique together. guidHash is an md5 hash of the guid
