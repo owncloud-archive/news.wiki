@@ -57,7 +57,6 @@
 ## REST
 
 ### Folders
-### Folders
 
 **GET /folders**: Returns all folders
 **GET /folders/{folderId}**: Returns the folder with the id folderId 
