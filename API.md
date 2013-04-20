@@ -35,7 +35,7 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
 ```js
 [
     {
-        "guidHash":"5f885222559c1e02706c2dd6824920c1",
+        "guidHash":"5f885222559c1e02706c2dd6824920c1", // md5 hash of guid
         "guid": "tag:www.archlinux.org,2013-04-10:\/news\/netctl-is-now-in-core\/",
         "url": "https:\/\/www.archlinux.org\/news\/netctl-is-now-in-core\/",
         "title": "netctl is now in [core]",
