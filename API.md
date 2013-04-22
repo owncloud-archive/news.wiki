@@ -45,7 +45,8 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
         "enclosureMime": "audio\/ogg",
         "enclosureLink": "http:\/\/link\/to.ogg",
         "feedId": 651,
-        "status": 2, // 2 means unread, 4 means starred. Can be combined e.g. 6 is starred and unread
+        "unread": true,
+        "starred": false,
         "lastModified": 1366299808,
         "id": 17866
     }, // etc
