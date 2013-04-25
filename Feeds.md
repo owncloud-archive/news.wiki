@@ -81,7 +81,7 @@ Deletes a feed with the id feedId and all of its  items
 * **Parameters**: 
 ```js
 {
-    folderId: 0, //  id of the parent folder, 0 for root, optional
+    folderId: 0, //  id of the parent folder, 0 for root
 }
 ```
 * **Returns**: nothing
