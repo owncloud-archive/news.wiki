@@ -113,10 +113,11 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
     id: 12 // the id of the folder or feed, Use 0 for Starred and All
 }
 ```
+- - -
 
-**Comment**: autopaging would work like this:
+Autopaging would work like this:
 
-Scenario: Get the **first 20** items from a feed with **id 12**
+**Scenario**: Get the **first 20** items from a feed with **id 12**
 
 * **GET /items/newest/id**: returns 2000 -> thats the lowerThanId parameter
 * **GET /items**: with the parameters:
@@ -140,6 +141,7 @@ Now get the next **20** items:
     id: 12
 }
 
+- - -
 
 * **GET /items/updated**: Returns a list with all updated and new items. Parameters:
 ```js
