@@ -68,14 +68,14 @@ Creates a new feed and returns the feed
 
 ## Delete a feed
 Deletes a feed with the id feedId and all of its  items
-* **Method**: POST
+
+* **Method**: DELETE
 * **Route**: /feeds/{feedId}
 * **Parameters**: none
 * **Returns**: nothing
 
 ## Move a feed to a different folder
 
-Deletes a feed with the id feedId and all of its  items
 * **Method**: PUT
 * **Route**: /feeds/{feedId}/move
 * **Parameters**: 
@@ -88,7 +88,6 @@ Deletes a feed with the id feedId and all of its  items
 
 ## Mark items of a feed as read
 
-Deletes a feed with the id feedId and all of its  items
 * **Method**: PUT
 * **Route**: /feeds/{feedId}/read
 * **Parameters**: 
