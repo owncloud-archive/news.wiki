@@ -49,9 +49,10 @@ This is basically only needed the first time an item is being fetched. The id is
 ]
 ```
 
+### Example
 Autopaging would work like this:
 
-**Scenario**: Get the **first 20** items from a feed with **id 12**
+* Get the **first 20** items from a feed with **id 12**
 
 * **GET /items/newest/id**: returns 2000 -> thats the lowerThanId parameter
 * **GET /items**: with the parameters:
@@ -64,8 +65,11 @@ Autopaging would work like this:
     "id": 12
 }
 ```
-Now get the next **20** items:
+
+* Get the next **20** items:
+
 * **GET /items**: with the parameters:
+
 ```js
 {
     "newestItemId": 2000, 
