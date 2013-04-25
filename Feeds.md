@@ -47,8 +47,8 @@ Creates a new feed and returns the feed
 * **Parameters**: 
 ```js
 {
-    url: "http:\/\/www.cyanogenmod.org\/wp-content\/themes\/cyanogenmod\/images\/favicon.ico",
-    folderId: 81 //  id of the parent folder, 0 for root
+    "url": "http:\/\/www.cyanogenmod.org\/wp-content\/themes\/cyanogenmod\/images\/favicon.ico",
+    "folderId": 81 //  id of the parent folder, 0 for root
 }
 ```
 * **Returns**:
@@ -81,7 +81,7 @@ Deletes a feed with the id feedId and all of its  items
 * **Parameters**: 
 ```js
 {
-    folderId: 0, //  id of the parent folder, 0 for root
+    "folderId": 0, //  id of the parent folder, 0 for root
 }
 ```
 * **Returns**: nothing
@@ -96,5 +96,4 @@ Deletes a feed with the id feedId and all of its  items
     "newestItemId": 10 //  mark all items read lower than that id, 0 marks all read
 }
 ```
-
 
