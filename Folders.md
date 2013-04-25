@@ -1,9 +1,9 @@
 ## Get all folders
 
-**Method**: GET
-**Route**: /folders
-**Parameters**: none
-**Returns**:
+* **Method**: GET
+* **Route**: /folders
+* **Parameters**: none
+* **Returns**:
 ```js
 [
     {
@@ -15,10 +15,11 @@
 ```
 
 ## Get one folder
-**Method**: GET
-**Route**: /folders/{folderId}
-**Parameters**: none
-**Returns**:
+
+* **Method**: GET
+* **Route**: /folders/{folderId}
+* **Parameters**: none
+* **Returns**:
 ```js
 {
     "name": "Media",
@@ -29,15 +30,15 @@
 ## Create a folder
 Creates a new folder and returns a new folder object
 
-**Method**: POST
-**Route**: /folders
-**Parameters**: 
+* **Method**: POST
+* **Route**: /folders
+* **Parameters**: 
 ```js
 {
     name: "folder name"
 }
 ```
-**Returns**:
+* **Returns**:
 ```js
 {
     "name": "Media",
@@ -48,23 +49,22 @@ Creates a new folder and returns a new folder object
 ## Delete a folder
 Deletes a folder with the id folderId and all the feeds it contains
 
-**Method**: DELETE
-**Route**: /folders/{folderId}
-**Parameters**: none
-**Returns**: nothing
+* **Method**: DELETE
+* **Route**: /folders/{folderId}
+* **Parameters**: none
+* **Returns**: nothing
 
 ## Update a folder
 Only the name can be updated
 
-**Method**: PUT
-**Route**: /folders/{folderId}
-**Parameters**: 
+* **Method**: PUT
+* **Route**: /folders/{folderId}
+* **Parameters**: 
 ```js
 {
     name: "folder name"
 }
 ```
-**Returns**: nothing
-
+* **Returns**: nothing
 
 
