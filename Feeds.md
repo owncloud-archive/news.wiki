@@ -93,6 +93,8 @@ Deletes a feed with the id feedId and all of its  items
 * **Parameters**: 
 ```js
 {
-    "lowerThanEuqalId": 10 //  mark all items read lower than that id
+    // mark all items read lower than equal that id
+    // this is mean to prevent marking items as read which the client/user does not yet know of
+    "newestItemId": 10 
 }
 ```
