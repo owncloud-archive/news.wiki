@@ -53,8 +53,7 @@ Autopaging would work like this:
 
 * Get the **first 20** items from a feed with **id 12**
 
-* **GET /items/newest/id**: returns 2000 -> thats the lowerThanId parameter
-* **GET /items**: with the parameters:
+* **GET /items/newest/id**: returns 2000 -> thats the lowerThanId parameter: **GET /items**: 
 ```js
 {
     "newestItemId": 2000, 
@@ -65,9 +64,7 @@ Autopaging would work like this:
 }
 ```
 
-* Get the next **20** items:
-
-* **GET /items**: with the parameters:
+* Get the next **20** items: **GET /items**: 
 
 ```js
 {
