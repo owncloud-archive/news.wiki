@@ -1,4 +1,5 @@
 ## Get all folders
+
 **Method**: GET
 **Route**: /folders
 **Parameters**: none
