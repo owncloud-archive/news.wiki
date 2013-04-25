@@ -116,10 +116,10 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
 
 **Comment**: autopaging would work like this:
 
-Scenario: Get the first 20 items from a feed with id 12
+Scenario: Get the **first 20** items from a feed with **id 12**
 
-* GET /items/newest/id: returns 2000 -> thats the lowerThanId parameter
-* GET /items: with the parameters:
+* **GET /items/newest/id**: returns 2000 -> thats the lowerThanId parameter
+* **GET /items**: with the parameters:
 ```js
 {
     lowerThanId: 2000, 
@@ -129,8 +129,8 @@ Scenario: Get the first 20 items from a feed with id 12
     id: 12
 }
 ```
-Now get the next 20 items:
-* GET /items: with the parameters:
+Now get the next **20** items:
+* **GET /items**: with the parameters:
 ```js
 {
     lowerThanId: 2000, 
