@@ -93,7 +93,7 @@ Deletes a feed with the id feedId and all of its  items
 * **Parameters**: 
 ```js
 {
-    "newestItemId": 10 //  mark all items read lower than that id, 0 marks all read
+    "newestItemId": 10 //  mark all items read lower than that id
 }
 ```
 
