@@ -91,6 +91,7 @@ Deletes a feed with the id feedId and all of its  items
 * **Method**: PUT
 * **Route**: /feeds/{feedId}/read
 * **Parameters**: 
+```js
 {
     newestItemId: 10, //  mark all items read lower than that id, 0 marks all read
 }
