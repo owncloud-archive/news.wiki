@@ -113,7 +113,7 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
     id: 12 // the id of the folder or feed, Use 0 for Starred and All
 }
 ```
-- - -
+***
 
 Autopaging would work like this:
 
@@ -140,8 +140,9 @@ Now get the next **20** items:
     type: 1,
     id: 12
 }
+```
 
-- - -
+***
 
 * **GET /items/updated**: Returns a list with all updated and new items. Parameters:
 ```js
