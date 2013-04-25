@@ -7,6 +7,6 @@ Depending on the flexibility of the **OCS API** we may support **XML** and **JSO
 
 ## Spezification
 
-* [Folders](wiki/Folders)
-* [Feeds](wiki/Feeds)
-* [Items](wiki/Items)
+* [Folders](Folders)
+* [Feeds](Feeds)
+* [Items](Items)
