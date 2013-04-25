@@ -102,17 +102,46 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
 ```
 
 ### Items
+* **GET /items/newest/id**: Returns the highest item id in JSON: {id: 13}. This is only needed the first time you fetch items so no newly created items will mess up the ordering by pubdate
 * **GET /items**: Returns a list with all items. Parameters:
 ```js
 {
-    limit: 10, //  the number of items that should be returned
-    offset: 31, // only items lower than this id, 0 for the newest ones
+    lowerThanId: 13, // only return older (lower id) items than the one with id 13
+    batchSize: 10, //  the number of items that should be returned
+    offset: 30, // return the items starting at index 30
     type: 1, // the type of the query (Feed: 0, Folder: 1, Starred: 2, All: 3)
     id: 12 // the id of the folder or feed, Use 0 for Starred and All
 }
 ```
 
-* **GET /items/new**: Returns a list with all updated and new items. Parameters:
+**Comment**: autopaging would work like this:
+
+Scenario: Get the first 20 items from a feed with id 12
+
+* GET /items/newest/id: returns 2000 -> thats the lowerThanId parameter
+* GET /items: with the parameters:
+```js
+{
+    lowerThanId: 2000, 
+    batchSize: 20,
+    offset: 0,
+    type: 1,
+    id: 12
+}
+
+Now get the next 20 items:
+* GET /items: with the parameters:
+```js
+{
+    lowerThanId: 2000, 
+    batchSize: 20,
+    offset: 20,
+    type: 1,
+    id: 12
+}
+
+
+* **GET /items/updated**: Returns a list with all updated and new items. Parameters:
 ```js
 {
     lastModified: 123231, // returns only items with a lastModified timestamp >= than this one
