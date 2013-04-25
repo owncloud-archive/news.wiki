@@ -62,7 +62,7 @@ Only the name can be updated
 * **Parameters**: 
 ```js
 {
-    name: "folder name"
+    "name": "folder name"
 }
 ```
 * **Returns**: nothing
