@@ -2,7 +2,7 @@
 This is basically only needed the first time an item is being fetched. The id is used to set the current state of the reader and is used for:
 
 * [Ensuring that marking a feed read](https://github.com/owncloud/news/wiki/Feeds#mark-items-of-a-feed-as-read) will not mark items as read that have been recently fetched without the reader and user knowing of them.
-* Ensuring that auto-paging will not fetch feeds which have just been added at some place in the item list
+* [Ensuring that auto-paging](https://github.com/owncloud/news/wiki/Items#example) will not fetch feeds which have just been added at some place in the item list
 
 * **Method**: GET
 * **Route**: /items/newest/id
