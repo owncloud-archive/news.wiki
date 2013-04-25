@@ -7,7 +7,6 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
 ```js
 [
     {
-        "parentId": 0,
         "name": "Media",
         "id": 79
     }, // etc
@@ -59,7 +58,7 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
 
 * **GET /folders**: Returns all folders
 * **GET /folders/{folderId}**: Returns the folder with the id folderId 
-* **POST /folders**: Creates a new folder. Parameters:
+* **POST /folders**: Creates a new folder and returns a new folder object. Parameters:
 
 ```js
 {
