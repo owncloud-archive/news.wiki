@@ -102,7 +102,13 @@ This is still a draft, discussion in [#105](https://github.com/owncloud/news/iss
 ```
 
 ### Items
-* **GET /items/newest/id**: Returns the highest item id in JSON e.g.: **{id: 13}**. This is only needed the first time you fetch items so no newly created items will mess up the ordering by pubdate
+* **GET /items/newest/id**: Returns the highest item id in JSON e.g.: 
+```js
+{
+    id: 13
+}
+```
+This is only needed the first time you fetch items so no newly created items will mess up the ordering by pubdate
 * **GET /items**: Returns a list with all items. Parameters:
 ```js
 {
