@@ -19,9 +19,8 @@ This is basically only needed the first time an item is being fetched. The id is
 * **Parameters**: 
 ```js
 {
-    "newestItemId": 13, // only return older (lower than equal that id) items than the one with id 13
     "batchSize": 10, //  the number of items that should be returned
-    "offset": 30, // return the items starting at index 30
+    "offset": 30, // only return older (lower than equal that id) items than the one with id 30
     "type": 1, // the type of the query (Feed: 0, Folder: 1, Starred: 2, All: 3)
     "id": 12 // the id of the folder or feed, Use 0 for Starred and All
 }
@@ -53,10 +52,9 @@ Autopaging would work like this:
 
 * Get the **first 20** items from a feed with **id 12**
 
-* **GET /items/newest/id**: returns 2000 -> thats the lowerThanId parameter: **GET /items**: 
+**GET /items**: 
 ```js
 {
-    "newestItemId": 2000, 
     "batchSize": 20,
     "offset": 0,
     "type": 1,
@@ -64,13 +62,14 @@ Autopaging would work like this:
 }
 ```
 
+The item with the lowest item id is 43.
+
 * Get the next **20** items: **GET /items**: 
 
 ```js
 {
-    "newestItemId": 2000, 
     "batchSize": 20,
-    "offset": 20,
+    "offset": 43,
     "type": 1,
     "id": 12
 }
