@@ -5,7 +5,7 @@ Depending on the flexibility of the [OCS API](http://www.freedesktop.org/wiki/Sp
     ?format=json
     ?format=xml
 
-## Spezification
+## Specification
 
 * [Folders](Folders)
 * [Feeds](Feeds)
