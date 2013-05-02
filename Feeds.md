@@ -74,18 +74,59 @@ Creates a new feed and returns the feed
     "folderId": 81 //  id of the parent folder, 0 for root
 }
 ```
+* **Return codes**:
+ * **409**: If the feed exists already
 * **Returns**:
+**XML**:
+```xml
+<?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>100</statuscode>
+  <message/>
+ </meta>
+ <data>
+  <feeds>
+   <element>
+    <id>67</id>
+    <url>http://planetkde.org/rss20.xml</url>
+    <title>Planet KDE</title>
+    <faviconLink>http://planetkde.org/favicon.ico</faviconLink>
+    <added>1367254505</added>
+    <folderId>6</folderId>
+    <unreadCount>17</unreadCount>
+    <link>http://planetkde.org/</link>
+   </element>
+  </feeds>
+ </data>
+</ocs>
+```
+
+**JSON**:
 ```js
 {
-    "url": "http:\/\/www.cyanogenmod.com\/feed",
-    "title": "CyanogenMod",
-    "faviconLink": "http:\/\/www.cyanogenmod.org\/wp-content\/themes\/cyanogenmod\/images\/favicon.ico",
-    "added": 1366299820, // unix timestamp
-    "folderId": 81,
-    "unreadCount": 0,
-    "link": "http:\/\/www.cyanogenmod.org\/",
-    "preventUpdate": false,
-    "id": 655
+  "ocs": {
+    "meta": {
+      "status": "ok",
+      "statuscode": 100,
+      "message": null
+    },
+    "data": {
+      "feeds": [
+        {
+          "id": 39,
+          "url": "http://feeds.feedburner.com/oatmealfeed",
+          "title": "The Oatmeal - Comics, Quizzes, & Stories",
+          "faviconLink": "http://theoatmeal.com/favicon.ico",
+          "added": 1367063790,
+          "folderId": 4,
+          "unreadCount": 9,
+          "link": "http://theoatmeal.com/"
+        }
+      ]
+    }
+  }
 }
 ```
 
