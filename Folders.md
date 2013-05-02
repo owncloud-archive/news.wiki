@@ -1,5 +1,6 @@
 ## Get all folders
 
+* **Status**: Implemented
 * **Method**: GET
 * **Route**: /folders
 * **Parameters**: none
@@ -49,6 +50,7 @@
 ## Create a folder
 Creates a new folder and returns a new folder object
 
+* **Status**: Not implemented
 * **Method**: POST
 * **Route**: /folders
 * **Parameters**: 
@@ -104,6 +106,7 @@ Creates a new folder and returns a new folder object
 ## Delete a folder
 Deletes a folder with the id folderId and all the feeds it contains
 
+* **Status**: Not implemented
 * **Method**: DELETE
 * **Route**: /folders/{folderId}
 * **Parameters**: none
@@ -114,6 +117,7 @@ Deletes a folder with the id folderId and all the feeds it contains
 ## Rename a folder
 Only the name can be updated
 
+* **Status**: Not implemented
 * **Method**: PUT
 * **Route**: /folders/{folderId}
 * **Parameters**: 
