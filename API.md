@@ -21,6 +21,7 @@ The output defaults to XML. If you want to get JSON append this to the URL:
     ?format=json
 
 Output from the application is wrapped inside a **data** element:
+
 **XML**:
 ```xml
 <?xml version="1.0"?>
@@ -36,7 +37,7 @@ Output from the application is wrapped inside a **data** element:
 </ocs>
 ```
 **JSON**:
-```json
+```js
 {
   "ocs": {
     "meta": {
@@ -45,7 +46,7 @@ Output from the application is wrapped inside a **data** element:
       "message": null
     },
     "data": {
-      /* data here */
+      // data here
     }
   }
 }
