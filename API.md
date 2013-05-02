@@ -1,9 +1,12 @@
 **WARNING**: This is still a draft, discussion in [#105](https://github.com/owncloud/news/issues/105)
 
-Depending on the flexibility of the [OCS API](http://www.freedesktop.org/wiki/Specifications/open-collaboration-services) we may support **XML** and **JSON** by appending this to the URL:
+The News app uses the [OCS API](http://www.freedesktop.org/wiki/Specifications/open-collaboration-services). The output defaults to XML. If you want to get JSON append this to the URL:
     
     ?format=json
-    ?format=xml
+
+Because REST is stateless you have to send user and password each time you access the API. Therefore running ownCloud **with SSL is highly recommended** otherwise everyone in your network can log your credentials:
+
+    https://user:password@yourowncloud.com/v1/apps/news
 
 ## Specification
 
