@@ -111,7 +111,7 @@ Deletes a folder with the id folderId and all the feeds it contains
  * **998**: If the folder does not exist
 * **Returns**: nothing
 
-## Update a folder
+## Rename a folder
 Only the name can be updated
 
 * **Method**: PUT
@@ -122,4 +122,6 @@ Only the name can be updated
     "name": "folder name"
 }
 ```
+* **Return codes**:
+ * **409**: If the folder exists already
 * **Returns**: nothing
