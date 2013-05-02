@@ -67,7 +67,7 @@
 ## Create a feed
 Creates a new feed and returns the feed
 
-* **Status**: Not implemented
+* **Status**: Implemented
 * **Method**: POST
 * **Route**: /feeds
 * **Parameters**: 
@@ -137,7 +137,7 @@ Creates a new feed and returns the feed
 ## Delete a feed
 Deletes a feed with the id feedId and all of its  items
 
-* **Status**: Not implemented
+* **Status**: Implemented
 * **Method**: DELETE
 * **Route**: /feeds/{feedId}
 * **Parameters**: none
@@ -147,7 +147,7 @@ Deletes a feed with the id feedId and all of its  items
 
 ## Move a feed to a different folder
 
-* **Status**: Not implemented
+* **Status**: Implemented
 * **Method**: PUT
 * **Route**: /feeds/{feedId}/move
 * **Parameters**: 
@@ -162,7 +162,7 @@ Deletes a feed with the id feedId and all of its  items
 
 ## Mark items of a feed as read
 
-* **Status**: Not implemented
+* **Status**: Implemented
 * **Method**: PUT
 * **Route**: /feeds/{feedId}/read
 * **Parameters**: 
