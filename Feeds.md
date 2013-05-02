@@ -62,24 +62,6 @@
 }
 ```
 
-## Get one feed
-* **Method**: GET
-* **Route**: /feeds/{feedId}
-* **Parameters**: none
-* **Returns**:
-```js
-{
-    "url": "http:\/\/www.cyanogenmod.com\/feed",
-    "title": "CyanogenMod",
-    "faviconLink": "http:\/\/www.cyanogenmod.org\/wp-content\/themes\/cyanogenmod\/images\/favicon.ico",
-    "added": 1366299820, // unix timestamp
-    "folderId": 81,
-    "unreadCount": 0,
-    "link": "http:\/\/www.cyanogenmod.org\/",
-    "id": 655
-}
-```
-
 ## Create a feed
 Creates a new feed and returns the feed
 
