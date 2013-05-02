@@ -4,9 +4,17 @@ The News app uses the [OCS API](http://www.freedesktop.org/wiki/Specifications/o
     
     ?format=json
 
-Because REST is stateless you have to send user and password each time you access the API. Therefore running ownCloud **with SSL is highly recommended** otherwise everyone in your network can log your credentials:
+Because REST is stateless you have to send user and password each time you access the API. Therefore running ownCloud **with SSL is highly recommended** otherwise **everyone in your network can log your credentials**:
 
     https://user:password@yourowncloud.com/v1/apps/news
+
+The base URL for all calls is:
+
+    https://user:password@yourowncloud.com/v1/apps/news
+
+All defined routes in the Specification are appended to this url. To access all feeds for instance use this url:
+
+    GET https://user:password@yourowncloud.com/v1/apps/news/feeds
 
 ## Specification
 
