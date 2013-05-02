@@ -1,5 +1,3 @@
-**WARNING**: This is still a draft, discussion in [#105](https://github.com/owncloud/news/issues/105)
-
 The News app uses the [OCS API](http://www.freedesktop.org/wiki/Specifications/open-collaboration-services).
 
 ## Authentication & Basics
