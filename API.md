@@ -28,8 +28,7 @@ Output from the application is wrapped inside a **data** element:
  <meta>
   <status>ok</status>
   <statuscode>100</statuscode>
-  <message></message>
-  <totalitems>23</totalitems>
+  <message/>
  </meta>
  <data>
    <!-- data here -->
