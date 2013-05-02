@@ -136,6 +136,8 @@ Deletes a feed with the id feedId and all of its  items
 * **Method**: DELETE
 * **Route**: /feeds/{feedId}
 * **Parameters**: none
+* **Return codes**:
+ * **998**: If the feed does not exist
 * **Returns**: nothing
 
 ## Move a feed to a different folder
@@ -145,9 +147,11 @@ Deletes a feed with the id feedId and all of its  items
 * **Parameters**: 
 ```js
 {
-    "folderId": 0, //  id of the parent folder, 0 for root
+    "folderId": 0 //  id of the parent folder, 0 for root
 }
 ```
+* **Return codes**:
+ * **998**: If the feed does not exist
 * **Returns**: nothing
 
 ## Mark items of a feed as read
@@ -162,3 +166,6 @@ Deletes a feed with the id feedId and all of its  items
     "newestItemId": 10 
 }
 ```
+* **Return codes**:
+ * **998**: If the feed does not exist
+* **Returns**: nothing
