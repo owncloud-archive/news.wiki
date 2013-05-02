@@ -62,6 +62,7 @@ The statuscode can be any of the following numbers:
 * **998** - not found
 * **999** - unknown error
 
+**Hint**: This will be changed to HTTP error codes in OCS 2.0
 ## Specification
 
 * [Folders](Folders)
