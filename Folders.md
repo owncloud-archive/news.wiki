@@ -123,5 +123,6 @@ Only the name can be updated
 }
 ```
 * **Return codes**:
+ * **409**: If the folder name does already exist
  * **998**: If the folder does not exist
 * **Returns**: nothing
