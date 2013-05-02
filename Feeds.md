@@ -79,6 +79,7 @@ Creates a new feed and returns the feed
 ```
 * **Return codes**:
  * **409**: If the feed exists already
+ * **998**: If the feed cant be read (most likely contains errors)
 * **Returns**:
 **XML**:
 ```xml
