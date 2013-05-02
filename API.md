@@ -1,4 +1,4 @@
-Note: The API does not work without https://github.com/owncloud/core/pull/3216
+**Note**: The API does not work without https://github.com/owncloud/core/pull/3216
 
 The News app uses the [OCS API](http://www.freedesktop.org/wiki/Specifications/open-collaboration-services).
 
