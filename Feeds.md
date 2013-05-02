@@ -25,6 +25,7 @@
     <unreadCount>17</unreadCount>
     <link>http://planetkde.org/</link>
    </element>
+   <!-- etc -->
   </feeds>
   <starredCount>2</starredCount>
   <newestItemId>3443</newestItemId>
@@ -35,28 +36,29 @@
 **JSON**:
 ```js
 {
-    "ocs": {
-        "meta": {
-            "status": "ok",
-            "statuscode": 100,
-            "message": null
-        },
-        "data": {
-            "feeds": [
-                {
-                    "id": 39,
-                    "url": "http://feeds.feedburner.com/oatmealfeed",
-                    "title": "The Oatmeal - Comics, Quizzes, & Stories",
-                    "faviconLink": "http://theoatmeal.com/favicon.ico",
-                    "added": 1367063790,
-                    "folderId": 4,
-                    "unreadCount": 9,
-                    "link": "http://theoatmeal.com/"
-                },           ],
-            "starredCount": 2,
-            "newestItemId": 3443  // use this for marking feeds read 
-        }
+  "ocs": {
+    "meta": {
+      "status": "ok",
+      "statuscode": 100,
+      "message": null
+    },
+    "data": {
+      "feeds": [
+        {
+          "id": 39,
+          "url": "http://feeds.feedburner.com/oatmealfeed",
+          "title": "The Oatmeal - Comics, Quizzes, & Stories",
+          "faviconLink": "http://theoatmeal.com/favicon.ico",
+          "added": 1367063790,
+          "folderId": 4,
+          "unreadCount": 9,
+          "link": "http://theoatmeal.com/"
+        }, // etc
+      ],
+      "starredCount": 2,
+      "newestItemId": 3443  // use this for marking feeds read 
     }
+  }
 }
 ```
 
