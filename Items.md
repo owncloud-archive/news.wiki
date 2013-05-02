@@ -1,4 +1,5 @@
 ## Get items
+* **Status**: Implemented
 * **Method**: GET
 * **Route**: /items
 * **Parameters**: 
@@ -113,6 +114,7 @@ The item with the lowest item id is 43.
 ## Get updated items
 This is used to stay up to date.
 
+* **Status**: Not implemented
 * **Method**: GET
 * **Route**: /items/updated
 * **Parameters**: 
@@ -194,6 +196,7 @@ This is used to stay up to date.
 ```
 
 ## Mark an item as read
+* **Status**: Not implemented
 * **Method**: PUT
 * **Route**: /items/{itemId}/read
 * **Parameters**: none
@@ -202,6 +205,7 @@ This is used to stay up to date.
 * **Returns**: nothing
 
 ## Mark an item as unread
+* **Status**: Not implemented
 * **Method**: PUT
 * **Route**: /items/{itemId}/unread
 * **Parameters**: none
@@ -210,7 +214,7 @@ This is used to stay up to date.
 * **Returns**: nothing
 
 ## Mark an item as starred
-
+* **Status**: Not implemented
 * **Method**: PUT
 * **Route**: /items/{feedId}/{guidHash}/star
 * **Parameters**: none
@@ -219,7 +223,7 @@ This is used to stay up to date.
 * **Returns**: nothing
 
 ## Mark an item as unstarred
-
+* **Status**: Not implemented
 * **Method**: PUT
 * **Route**: /items/{feedId}/{guidHash}/unstar
 * **Parameters**: none
