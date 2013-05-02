@@ -44,8 +44,9 @@ Output from the application is wrapped inside a **data** element:
       "statuscode": 100,
       "message": null
     },
-  "data": {
-    // data here
+    "data": {
+      /* data here */
+    }
   }
 }
 
