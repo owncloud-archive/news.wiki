@@ -17,7 +17,6 @@
             "folderId": 81,
             "unreadCount": 0,
             "link": "http:\/\/www.cyanogenmod.org\/",
-            "preventUpdate": false,
             "id": 655
         }, // etc
     ]
@@ -38,7 +37,6 @@
     "folderId": 81,
     "unreadCount": 0,
     "link": "http:\/\/www.cyanogenmod.org\/",
-    "preventUpdate": false,
     "id": 655
 }
 ```
