@@ -42,10 +42,10 @@ Output from the application is wrapped inside a **data** element:
   "ocs": {
     "meta": {
       "status": "ok",
-      "statuscode":100,
-      "message":null
+      "statuscode": 100,
+      "message": null
     },
-  "data":{
+  "data": {
     // data here
   }
 }
