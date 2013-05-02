@@ -197,12 +197,16 @@ This is used to stay up to date.
 * **Method**: PUT
 * **Route**: /items/{itemId}/read
 * **Parameters**: none
+* **Return codes**:
+ * **998**: If the item does not exist
 * **Returns**: nothing
 
 ## Mark an item as unread
 * **Method**: PUT
 * **Route**: /items/{itemId}/unread
 * **Parameters**: none
+* **Return codes**:
+ * **998**: If the item does not exist
 * **Returns**: nothing
 
 ## Mark an item as starred
@@ -210,6 +214,8 @@ This is used to stay up to date.
 * **Method**: PUT
 * **Route**: /items/{feedId}/{guidHash}/star
 * **Parameters**: none
+* **Return codes**:
+ * **998**: If the item does not exist
 * **Returns**: nothing
 
 ## Mark an item as unstarred
@@ -217,4 +223,6 @@ This is used to stay up to date.
 * **Method**: PUT
 * **Route**: /items/{feedId}/{guidHash}/unstar
 * **Parameters**: none
+* **Return codes**:
+ * **998**: If the item does not exist
 * **Returns**: nothing
