@@ -56,6 +56,7 @@ Output from the application is wrapped inside a **data** element:
 The statuscode can be any of the following numbers:
 
 * **100** - successfull
+* **409** - conflict error: the object which should be created exists already
 * **996** - server error
 * **997** - not authorized
 * **998** - not found
