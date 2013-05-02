@@ -4,14 +4,54 @@
 * **Route**: /folders
 * **Parameters**: none
 * **Returns**:
+
+**XML**:
+```xml
+<?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>100</statuscode>
+  <message/>
+ </meta>
+ <data>
+  <folders>
+   <element>
+    <id>4</id>
+    <name>Media</name>
+   </element>
+   <element>
+    <id>5</id>
+    <name>IT</name>
+   </element>
+   <element>
+    <id>6</id>
+    <name>Open Source</name>
+   </element>
+   <!-- etc -->
+  </folders>
+ </data>
+</ocs>
+```
+
+**JSON**:
 ```js
-[
-    {
-        "name": "Media",
-        "id": 79
-    }, 
-    // etc
-]
+{
+  "ocs": {
+    "meta": {
+      "status": "ok",
+      "statuscode": 100,
+      "message": null
+    },
+  "data": {
+    "folders": [
+      {
+        "id": 4,
+        "name": "Media"
+      }, // etc
+    ]
+  }
+}
 ```
 
 ## Create a folder
@@ -53,5 +93,4 @@ Only the name can be updated
 }
 ```
 * **Returns**: nothing
-
 
