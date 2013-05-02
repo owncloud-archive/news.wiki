@@ -130,7 +130,7 @@ This is used to stay up to date.
 
 ## Mark an item as unread
 * **Method**: PUT
-* **Route**: /items/{itemId}/read
+* **Route**: /items/{itemId}/unread
 * **Parameters**: none
 * **Returns**: nothing
 
