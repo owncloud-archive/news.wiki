@@ -59,7 +59,6 @@ Creates a new folder and returns a new folder object
 ```
 * **Return codes**:
  * **409**: If the folder exists already
-
 * **Returns**:
 
 **XML**:
