@@ -107,6 +107,8 @@ Deletes a folder with the id folderId and all the feeds it contains
 * **Method**: DELETE
 * **Route**: /folders/{folderId}
 * **Parameters**: none
+* **Return codes**:
+ * **998**: If the folder does not exist
 * **Returns**: nothing
 
 ## Update a folder
