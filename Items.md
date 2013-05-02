@@ -1,18 +1,3 @@
-## Get the newest item id
-This is basically only needed the first time an item is being fetched. The id is used to set the current state of the reader and is used for:
-* [Ensuring that marking a feed read](https://github.com/owncloud/news/wiki/Feeds#mark-items-of-a-feed-as-read) will not mark items as read that have been recently fetched without the reader and user knowing of them.
-* [Ensuring that auto-paging](https://github.com/owncloud/news/wiki/Items#example) will not fetch feeds which have just been added at some place in the item list
-
-* **Method**: GET
-* **Route**: /items/newest/id
-* **Parameters**: none
-* **Returns**:
-```js
-{
-    id: 13
-}
-```
-
 ## Get items
 * **Method**: GET
 * **Route**: /items
@@ -77,7 +62,8 @@ The item with the lowest item id is 43.
 
 
 ## Get updated items
-This is used to stay up to date. The new **newestItemId** can be gotten from this request be getting the object with the highest id.
+This is used to stay up to date.
+
 * **Method**: GET
 * **Route**: /items/updated
 * **Parameters**: 
@@ -133,17 +119,6 @@ This is used to stay up to date. The new **newestItemId** can be gotten from thi
     "starred": false,
     "lastModified": 1366299808,
     "id": 17866
-}
-```
-
-## Get the starred count
-* **Method**: GET
-* **Route**: /items/starredcount
-* **Parameters**: none
-* **Returns**:
-```js
-{
-    "starredCount": 5
 }
 ```
 
