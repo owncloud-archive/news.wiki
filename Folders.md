@@ -14,19 +14,6 @@
 ]
 ```
 
-## Get one folder
-
-* **Method**: GET
-* **Route**: /folders/{folderId}
-* **Parameters**: none
-* **Returns**:
-```js
-{
-    "name": "Media",
-    "id": 79
-}
-```
-
 ## Create a folder
 Creates a new folder and returns a new folder object
 
