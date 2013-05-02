@@ -57,6 +57,9 @@ Creates a new folder and returns a new folder object
     "name": "folder name"
 }
 ```
+* **Return codes**:
+ * **409**: If the folder exists already
+
 * **Returns**:
 
 **XML**:
@@ -74,7 +77,6 @@ Creates a new folder and returns a new folder object
     <id>6</id>
     <name>Open Source</name>
    </element>
-   <!-- etc -->
   </folders>
  </data>
 </ocs>
@@ -94,7 +96,7 @@ Creates a new folder and returns a new folder object
       {
         "id": 4,
         "name": "Media"
-      }, // etc
+      }
     ]
   }
 }
