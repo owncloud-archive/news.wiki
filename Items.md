@@ -12,27 +12,72 @@
 }
 ```
 * **Returns**:
+
+**JSON**:
 ```js
-[
-    {
-        "guidHash":"5f885222559c1e02706c2dd6824920c1", // md5 hash of guid
-        "guid": "tag:www.archlinux.org,2013-04-10:\/news\/netctl-is-now-in-core\/",
-        "url": "https:\/\/www.archlinux.org\/news\/netctl-is-now-in-core\/",
-        "title": "netctl is now in [core]",
-        "author": "Florian Pritz",
-        "pubDate": 1365602946,
-        "body": "<p>Florian Pritz wrote:<\/p>\n<p>Meet netctl..<\/p>",
-        "enclosureMime": "audio\/ogg",
-        "enclosureLink": "http:\/\/link\/to.ogg",
-        "feedId": 651,
-        "unread": true,
-        "starred": false,
-        "lastModified": 1366299808,
-        "id": 17866
-    }, // etc
-]
+{
+  "ocs": {
+    "meta": {
+      "status": "ok",
+      "statuscode": 100,
+      "message": null
+    },
+    "data": {
+      "items": [
+        {
+          "id": 3443,
+          "guid": "http://grulja.wordpress.com/?p=76",
+          "guidHash": "3059047a572cd9cd5d0bf645faffd077",
+          "url": "http://grulja.wordpress.com/2013/04/29/plasma-nm-after-the-solid-sprint/",
+          "title": "Plasma-nm after the solid sprint",
+          "author": "Jan Grulich (grulja)",
+          "pubDate": 1367270544,
+          "body": "<p>At first I have to say...</p>",
+          "enclosureMime": null,
+          "enclosureLink": null,
+          "feedId": 67,
+          "unread": true,
+          "starred": false,
+          "lastModified": 1367273003
+        }, // etc
+      ]
+    }
+  }
+}
 ```
 
+**XML**:
+
+```xml
+<?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>100</statuscode>
+  <message/>
+ </meta>
+ <data>
+  <items>
+   <element>
+    <id>3443</id>
+    <guid>http://grulja.wordpress.com/?p=76</guid>
+    <guidHash>3059047a572cd9cd5d0bf645faffd077</guidHash>
+    <url>http://grulja.wordpress.com/2013/04/29/plasma-nm-after-the-solid-sprint/</url>
+    <title>Plasma-nm after the solid sprint</title>
+    <author>Jan Grulich (grulja)</author>
+    <pubDate>1367270544</pubDate>
+    <body>&lt;p&gt;At first I have to say...&lt;p&gt;</body>
+    <enclosureMime/>
+    <enclosureLink/>
+    <feedId>67</feedId>
+    <unread>1</unread>
+    <starred></starred>
+    <lastModified>1367273003</lastModified>
+   </element>
+  </items>
+ </data>
+</ocs>
+```
 ### Example
 Autopaging would work like this:
 
@@ -44,7 +89,8 @@ Autopaging would work like this:
     "batchSize": 20,
     "offset": 0,
     "type": 1,
-    "id": 12
+    "id": 12,
+    "getRead": false
 }
 ```
 
@@ -57,7 +103,8 @@ The item with the lowest item id is 43.
     "batchSize": 20,
     "offset": 43,
     "type": 1,
-    "id": 12
+    "id": 12,
+    "getRead": false
 }
 ```
 
@@ -78,25 +125,70 @@ This is used to stay up to date.
 }
 ```
 * **Returns**:
+**JSON**:
 ```js
-[
-    {
-        "guidHash":"5f885222559c1e02706c2dd6824920c1", // md5 hash of guid
-        "guid": "tag:www.archlinux.org,2013-04-10:\/news\/netctl-is-now-in-core\/",
-        "url": "https:\/\/www.archlinux.org\/news\/netctl-is-now-in-core\/",
-        "title": "netctl is now in [core]",
-        "author": "Florian Pritz",
-        "pubDate": 1365602946,
-        "body": "<p>Florian Pritz wrote:<\/p>\n<p>Meet netctl..<\/p>",
-        "enclosureMime": "audio\/ogg",
-        "enclosureLink": "http:\/\/link\/to.ogg",
-        "feedId": 651,
-        "unread": true,
-        "starred": false,
-        "lastModified": 1366299808,
-        "id": 17866
-    }, // etc
-]
+{
+  "ocs": {
+    "meta": {
+      "status": "ok",
+      "statuscode": 100,
+      "message": null
+    },
+    "data": {
+      "items": [
+        {
+          "id": 3443,
+          "guid": "http://grulja.wordpress.com/?p=76",
+          "guidHash": "3059047a572cd9cd5d0bf645faffd077",
+          "url": "http://grulja.wordpress.com/2013/04/29/plasma-nm-after-the-solid-sprint/",
+          "title": "Plasma-nm after the solid sprint",
+          "author": "Jan Grulich (grulja)",
+          "pubDate": 1367270544,
+          "body": "<p>At first I have to say...</p>",
+          "enclosureMime": null,
+          "enclosureLink": null,
+          "feedId": 67,
+          "unread": true,
+          "starred": false,
+          "lastModified": 1367273003
+        }, // etc
+      ]
+    }
+  }
+}
+```
+
+**XML**:
+
+```xml
+<?xml version="1.0"?>
+<ocs>
+ <meta>
+  <status>ok</status>
+  <statuscode>100</statuscode>
+  <message/>
+ </meta>
+ <data>
+  <items>
+   <element>
+    <id>3443</id>
+    <guid>http://grulja.wordpress.com/?p=76</guid>
+    <guidHash>3059047a572cd9cd5d0bf645faffd077</guidHash>
+    <url>http://grulja.wordpress.com/2013/04/29/plasma-nm-after-the-solid-sprint/</url>
+    <title>Plasma-nm after the solid sprint</title>
+    <author>Jan Grulich (grulja)</author>
+    <pubDate>1367270544</pubDate>
+    <body>&lt;p&gt;At first I have to say...&lt;p&gt;</body>
+    <enclosureMime/>
+    <enclosureLink/>
+    <feedId>67</feedId>
+    <unread>1</unread>
+    <starred></starred>
+    <lastModified>1367273003</lastModified>
+   </element>
+  </items>
+ </data>
+</ocs>
 ```
 
 ## Mark an item as read
