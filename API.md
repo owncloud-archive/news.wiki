@@ -64,7 +64,7 @@ The statuscode can be any of the following numbers:
 
 **Hint**: This will be changed to HTTP error codes in OCS 2.0
 ## Specification
-
+* [Generic](Generic)
 * [Folders](Folders)
 * [Feeds](Feeds)
 * [Items](Items)
