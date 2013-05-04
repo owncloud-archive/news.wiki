@@ -1,0 +1,4 @@
+June 1st - stable release
+May 27th - RC 2
+May 18th - RC 1
+May 11th - Beta 3
