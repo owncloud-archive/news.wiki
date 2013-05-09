@@ -30,7 +30,7 @@
    <!-- etc -->
   </feeds>
   <starredCount>2</starredCount>
-  <newestItemId>3443</newestItemId>
+  <newestItemId>3443</newestItemId> <!-- only sent if there are items -->
  </data>
 </ocs>
 ```
@@ -58,7 +58,7 @@
         }, // etc
       ],
       "starredCount": 2,
-      "newestItemId": 3443  // use this for marking feeds read 
+      "newestItemId": 3443  // only sent if there are items
     }
   }
 }
@@ -103,6 +103,7 @@ Creates a new feed and returns the feed
     <link>http://planetkde.org/</link>
    </element>
   </feeds>
+  <newestItemId>3443</newestItemId> <!-- only sent if there are items -->
  </data>
 </ocs>
 ```
@@ -129,7 +130,8 @@ Creates a new feed and returns the feed
           "link": "http://theoatmeal.com/"
         }
       ]
-    }
+    },
+    "newestItemId": 23 // only sent if there are items
   }
 }
 ```
