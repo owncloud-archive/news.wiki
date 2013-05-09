@@ -130,3 +130,20 @@ Only the name can be updated
  * **409**: If the folder name does already exist
  * **998**: If the folder does not exist
 * **Returns**: nothing
+
+## Mark items of a folder as read
+
+* **Status**: Implemented
+* **Method**: PUT
+* **Route**: /folders/{folderId}/read
+* **Parameters**: 
+```js
+{
+    // mark all items read lower than equal that id
+    // this is mean to prevent marking items as read which the client/user does not yet know of
+    "newestItemId": 10 
+}
+```
+* **Return codes**:
+ * **998**: If the feed does not exist
+* **Returns**: nothing
