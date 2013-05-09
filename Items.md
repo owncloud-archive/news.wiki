@@ -230,3 +230,21 @@ This is used to stay up to date.
 * **Return codes**:
  * **998**: If the item does not exist
 * **Returns**: nothing
+
+
+## Mark all items as read
+
+* **Status**: Implemented
+* **Method**: PUT
+* **Route**: /items/read
+* **Parameters**: 
+```js
+{
+    // mark all items read lower than equal that id
+    // this is mean to prevent marking items as read which the client/user does not yet know of
+    "newestItemId": 10 
+}
+```
+* **Return codes**:
+ * **998**: If the feed does not exist
+* **Returns**: nothing
