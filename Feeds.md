@@ -129,9 +129,9 @@ Creates a new feed and returns the feed
           "unreadCount": 9,
           "link": "http://theoatmeal.com/"
         }
-      ]
-    },
-    "newestItemId": 23 // only sent if there are items
+      ],
+      "newestItemId": 23 // only sent if there are items
+    }
   }
 }
 ```
