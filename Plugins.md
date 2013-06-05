@@ -1,14 +1,12 @@
-How to write plugins for the News app
-=====================================
+# How to write plugins for the News app
 You've got this cool idea that you'd like the News app to have but the developers are pricks and don't want to implement it? Create a plugin!
 
-General plugin infos
---------------------
+## General plugin infos
 A plugin is in essence a seperate app. You should first read the `intro <http://doc.owncloud.org/server/master/developer_manual/app/intro/createapp.html>`_ and `tutorial <http://doc.owncloud.org/server/master/developer_manual/app/appframework/tutorial.html>`_ and create the basic files.
 
 In addition to the basic structure you also want to make sure that the News app is enabled. To do that open :file:`my_news_plugin/appinfo/app.php` and add the following if:
 
-.. code-block:: php
+```php
 
 	<?php 	
 	namespace MyNewsPlugin;
@@ -21,15 +19,15 @@ In addition to the basic structure you also want to make sure that the News app 
 
 	}
 
-Serverside plugin
------------------
+```
+## Serverside plugin
 A serverside plugin is a plugin that uses the same infrastructure as the news app for its own purposes. An example would be a plugin that makes the starred entries of a user available via an interface or a bookmark app that that also shows starred articles as bookmarks.
 
 Its very easy to interface with the News app. Because all Classes are registered in the :file:`news/dependencyinjection/dicontainer.php` it takes almost no effort to use the same infrastructure.
 
 Since you dont want to extend the app but use its resources, its advised that you dont inherit from the **DIContainer** class but rather include it in your own container in :file:`my_news_plugin/dependencyinjection/dicontainer.php`:
 
-.. code-block:: php
+```php
 
 	<?php 
 	namespace OCA\MyNewsPlugin\DependencyInjection;
@@ -64,18 +62,17 @@ Since you dont want to extend the app but use its resources, its advised that yo
 
 		
 	}
-
+```
 Using this method you can basically access all the functionality of the news app in your own app.
 
-Clientside plugin
------------------
+## Clientside plugin
+
 A clientside plugin could either be a new interface for the news app or a script that enhances the current app.
 
-Custom script
-~~~~~~~~~~~~~
+### Custom script
 To add a simple script create the script in the :file:`my_news_plugin/js/script.js`, then use this inside your :file:`my_news_plugin/appinfo/app.php`:
 
-.. code-block:: php
+```php
 	
 	<?php 
 	namespace MyNewsPlugin;
@@ -89,10 +86,10 @@ To add a simple script create the script in the :file:`my_news_plugin/js/script.
 		$api->addStyle('style.css'); // add a stylesheet from css/styles.css
 
 	}
-
+```
 Inside your script you have to make sure that the News app is active. You can do that by using:
 
-.. code-block:: js
+```js
 	
 	(function ($, window, undefined) {
 		'use strict';
@@ -106,10 +103,9 @@ Inside your script you have to make sure that the News app is active. You can do
 		});
 
 	})(jQuery, window);
+```
 
-
-Custom user Interface
-~~~~~~~~~~~~~~~~~~~~~
+### Custom user Interface
 This is currently not yet possible to do but we're working on it ;)
 
 These issues need to be implemented:
