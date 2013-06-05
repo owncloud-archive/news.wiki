@@ -2,7 +2,7 @@
 You've got this cool idea that you'd like the News app to have but the developers are pricks and don't want to implement it? Create a plugin!
 
 ## General plugin infos
-A plugin is in essence a seperate app. You should first read the `intro <http://doc.owncloud.org/server/master/developer_manual/app/intro/createapp.html>`_ and `tutorial <http://doc.owncloud.org/server/master/developer_manual/app/appframework/tutorial.html>`_ and create the basic files.
+A plugin is in essence a seperate app. You should first read the [intro](http://doc.owncloud.org/server/master/developer_manual/app/intro/createapp.html) and [tutorial](http://doc.owncloud.org/server/master/developer_manual/app/appframework/tutorial.html) and create the basic files.
 
 In addition to the basic structure you also want to make sure that the News app is enabled. To do that open :file:`my_news_plugin/appinfo/app.php` and add the following if:
 
