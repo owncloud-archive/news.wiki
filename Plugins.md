@@ -4,7 +4,7 @@ You've got this cool idea that you'd like the News app to have but the developer
 ## General plugin infos
 A plugin is in essence a seperate app. You should first read the [intro](http://doc.owncloud.org/server/master/developer_manual/app/intro/createapp.html) and [tutorial](http://doc.owncloud.org/server/master/developer_manual/app/appframework/tutorial.html) and create the basic files.
 
-In addition to the basic structure you also want to make sure that the News app is enabled. To do that open :file:`my_news_plugin/appinfo/app.php` and add the following if:
+In addition to the basic structure you also want to make sure that the News app is enabled. To do that open **my_news_plugin/appinfo/app.php** and add the following if:
 
 ```php
 
@@ -23,9 +23,9 @@ In addition to the basic structure you also want to make sure that the News app 
 ## Serverside plugin
 A serverside plugin is a plugin that uses the same infrastructure as the news app for its own purposes. An example would be a plugin that makes the starred entries of a user available via an interface or a bookmark app that that also shows starred articles as bookmarks.
 
-Its very easy to interface with the News app. Because all Classes are registered in the :file:`news/dependencyinjection/dicontainer.php` it takes almost no effort to use the same infrastructure.
+Its very easy to interface with the News app. Because all Classes are registered in the **news/dependencyinjection/dicontainer.php** it takes almost no effort to use the same infrastructure.
 
-Since you dont want to extend the app but use its resources, its advised that you dont inherit from the **DIContainer** class but rather include it in your own container in :file:`my_news_plugin/dependencyinjection/dicontainer.php`:
+Since you dont want to extend the app but use its resources, its advised that you dont inherit from the **DIContainer** class but rather include it in your own container in **my_news_plugin/dependencyinjection/dicontainer.php**:
 
 ```php
 
@@ -70,7 +70,7 @@ Using this method you can basically access all the functionality of the news app
 A clientside plugin could either be a new interface for the news app or a script that enhances the current app.
 
 ### Custom script
-To add a simple script create the script in the :file:`my_news_plugin/js/script.js`, then use this inside your :file:`my_news_plugin/appinfo/app.php`:
+To add a simple script create the script in the **my_news_plugin/js/script.js**, then use this inside your **my_news_plugin/appinfo/app.php**:
 
 ```php
 	
@@ -110,7 +110,7 @@ This is currently not yet possible to do but we're working on it ;)
 
 These issues need to be implemented:
 
-* `Implement RESTful urls for the web backend <https://github.com/owncloud/news/issues/166>`_
-* `Move configuration into a config file instead of hard coding it in the container <https://github.com/owncloud/news/issues/167>`_
-* `Transition to Twig Templates <https://github.com/owncloud/news/issues/165>`_
-* `Seperate directives, filters, controllers and services into their own angularjs containers <https://github.com/owncloud/news/issues/164>`_
+* [Implement RESTful urls for the web backend]<https://github.com/owncloud/news/issues/166>`_
+* [Move configuration into a config file instead of hard coding it in the container](https://github.com/owncloud/news/issues/167)
+* [Transition to Twig Templates](https://github.com/owncloud/news/issues/165)
+* [Seperate directives, filters, controllers and services into their own angularjs containers](https://github.com/owncloud/news/issues/164)
