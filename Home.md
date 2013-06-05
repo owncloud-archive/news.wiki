@@ -1,6 +1,6 @@
 ## Management
 * [Release Schedule](wiki/schedule)
 
-## Developer Information
+## Developer Documentation
 * [How to write plugins](wiki/plugins)
 * [API documentation](wiki/API)
