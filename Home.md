@@ -2,5 +2,5 @@
 * [Release Schedule](wiki/schedule)
 
 ## Developer Information
-* [Plugins](wiki/plugins)
-* [API](wiki/API)
+* [How to write plugins](wiki/plugins)
+* [API documentation](wiki/API)
