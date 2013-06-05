@@ -1,3 +1,5 @@
+## News App 1.2
+
 ## News App 1.0
 
 * **June 1st** - stable release
