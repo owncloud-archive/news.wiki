@@ -1,4 +1,9 @@
 ## News App 1.2
+* **TBA** - stable release
+* **TBA** - RC 2
+* **TBA** - RC 1
+* **TBA** - beta
+* **TBA** - alpha
 
 ## News App 1.0
 
