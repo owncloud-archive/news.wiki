@@ -161,7 +161,7 @@ This is used to stay up to date.
 * **Returns**: nothing
 
 ## Mark multiple items as starred
-* **Status**: Implemented
+* **Status**: Implemented in 1.2
 * **Method**: PUT
 * **Route**: /items/{feedId}/{guidHash}/star/multiple
 * **Parameters**:
@@ -187,7 +187,7 @@ This is used to stay up to date.
 * **Returns**: nothing
 
 ## Mark multiple items as unstarred
-* **Status**: Implemented
+* **Status**: Implemented in 1.2
 * **Method**: PUT
 * **Route**: /items/{feedId}/{guidHash}/unstar/multiple
 * **Parameters**:
