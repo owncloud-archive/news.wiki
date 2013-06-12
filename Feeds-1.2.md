@@ -7,7 +7,7 @@
 * **Returns**:
 
 ```js
-"data": {
+{
   "feeds": [
     {
       "id": 39,
