@@ -5,7 +5,6 @@
 * **Route**: /folders
 * **Parameters**: none
 * **Returns**:
-
 ```js
 {
   "folders": [
@@ -32,7 +31,6 @@ Creates a new folder and returns a new folder object
 * **Return codes**:
  * **HTTP 409**: If the folder exists already
 * **Returns**:
-
 ```js
 {
   "folders": [
