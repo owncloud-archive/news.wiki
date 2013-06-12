@@ -118,6 +118,18 @@ This is used to stay up to date.
  * **HTTP 404**: If the item does not exist
 * **Returns**: nothing
 
+## Mark multiple items as read
+* **Status**: Implemented in 1.2
+* **Method**: PUT
+* **Route**: /items/{itemId}/read/multiple
+* **Parameters**: 
+```js
+{
+  "items": [2, 3] // ids of the items
+}
+```
+* **Returns**: nothing
+
 ## Mark an item as unread
 * **Status**: Implemented
 * **Method**: PUT
@@ -125,6 +137,18 @@ This is used to stay up to date.
 * **Parameters**: none
 * **Return codes**:
  * **HTTP 404**: If the item does not exist
+* **Returns**: nothing
+
+## Mark multiple items as unread
+* **Status**: Implemented in 1.2
+* **Method**: PUT
+* **Route**: /items/{itemId}/unread/multiple
+* **Parameters**: 
+```js
+{
+  "items": [2, 3] // ids of the items
+}
+```
 * **Returns**: nothing
 
 ## Mark an item as starred
@@ -136,6 +160,23 @@ This is used to stay up to date.
  * **HTTP 404**: If the item does not exist
 * **Returns**: nothing
 
+## Mark multiple items as starred
+* **Status**: Implemented
+* **Method**: PUT
+* **Route**: /items/{feedId}/{guidHash}/star/multiple
+* **Parameters**:
+```js
+{
+  "items": [
+    {
+      "feedId": 3,
+      "guidHash": "sdf"
+    }, // etc
+  ]
+}
+```
+* **Returns**: nothing
+
 ## Mark an item as unstarred
 * **Status**: Implemented
 * **Method**: PUT
@@ -145,6 +186,22 @@ This is used to stay up to date.
  * **HTTP 404**: If the item does not exist
 * **Returns**: nothing
 
+## Mark multiple items as unstarred
+* **Status**: Implemented
+* **Method**: PUT
+* **Route**: /items/{feedId}/{guidHash}/unstar/multiple
+* **Parameters**:
+```js
+{
+  "items": [
+    {
+      "feedId": 3,
+      "guidHash": "sdf"
+    }, // etc
+  ]
+}
+```
+* **Returns**: nothing
 
 ## Mark all items as read
 
