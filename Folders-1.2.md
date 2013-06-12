@@ -6,7 +6,6 @@
 * **Parameters**: none
 * **Returns**:
 
-**JSON**:
 ```js
 {
   "folders": [
@@ -34,7 +33,6 @@ Creates a new folder and returns a new folder object
  * **HTTP 409**: If the folder exists already
 * **Returns**:
 
-**JSON**:
 ```js
 {
   "folders": [
