@@ -5,7 +5,6 @@
 * **Route**: /feeds
 * **Parameters**: none
 * **Returns**:
-
 ```js
 {
   "feeds": [
@@ -23,7 +22,6 @@
   "starredCount": 2,
   "newestItemId": 3443  // only sent if there are items
 }
-
 ```
 
 ## Create a feed
