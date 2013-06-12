@@ -41,7 +41,7 @@ Creates a new feed and returns the feed
 ```
 * **Return codes**:
  * **HTTP 409**: If the feed exists already
- * **HTTP 500**: If the feed cant be read (most likely contains errors)
+ * **HTTP 415**: If the feed cant be read (most likely contains errors)
 * **Returns**:
 ```js
 {
