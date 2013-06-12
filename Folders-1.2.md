@@ -26,7 +26,7 @@ Creates a new folder and returns a new folder object
 * **Parameters**: 
 ```js
 {
-    "name": "folder name"
+  "name": "folder name"
 }
 ```
 * **Return codes**:
