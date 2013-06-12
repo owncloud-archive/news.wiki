@@ -85,7 +85,6 @@ This is used to stay up to date.
 }
 ```
 * **Returns**:
-**JSON**:
 ```js
 {
   "items": [
