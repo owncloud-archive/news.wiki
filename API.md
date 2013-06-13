@@ -1,3 +1,5 @@
+**This API is deprecated, please get your app working with the 1.2 API**
+
 The News app uses the [OCS API](http://www.freedesktop.org/wiki/Specifications/open-collaboration-services).
 
 ## Authentication & Basics
