@@ -119,7 +119,7 @@ This is used to stay up to date.
 ## Mark multiple items as read
 * **Status**: Implemented in 1.2
 * **Method**: PUT
-* **Route**: /items/{itemId}/read/multiple
+* **Route**: /items/read/multiple
 * **Parameters**: 
 ```js
 {
@@ -140,7 +140,7 @@ This is used to stay up to date.
 ## Mark multiple items as unread
 * **Status**: Implemented in 1.2
 * **Method**: PUT
-* **Route**: /items/{itemId}/unread/multiple
+* **Route**: /items/unread/multiple
 * **Parameters**: 
 ```js
 {
@@ -161,7 +161,7 @@ This is used to stay up to date.
 ## Mark multiple items as starred
 * **Status**: Implemented in 1.2
 * **Method**: PUT
-* **Route**: /items/{feedId}/{guidHash}/star/multiple
+* **Route**: /items/star/multiple
 * **Parameters**:
 ```js
 {
@@ -187,7 +187,7 @@ This is used to stay up to date.
 ## Mark multiple items as unstarred
 * **Status**: Implemented in 1.2
 * **Method**: PUT
-* **Route**: /items/{feedId}/{guidHash}/unstar/multiple
+* **Route**: /items/unstar/multiple
 * **Parameters**:
 ```js
 {
