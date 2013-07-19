@@ -3,5 +3,5 @@
 
 ## Developer Documentation
 * [How to write plugins](wiki/How-to-write-Plugins)
-* [API documentation](wiki/API)
-* [API 1.2 documentation](wiki/API-1.2)
+* [News app v1.0 API documentation (deprecated)](wiki/API)
+* [News app v1.2 API documentation](wiki/API-1.2)
