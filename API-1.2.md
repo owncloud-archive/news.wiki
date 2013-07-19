@@ -1,6 +1,5 @@
-The News app offers a RESTful API
+The **News app 1.2** offers a RESTful API
 
-This version is available in the the 1.2 version of the news app which is currently the **newest git version of the News app**
 ## Authentication & Basics
 Because REST is stateless you have to send user and password each time you access the API. Therefore running ownCloud **with SSL is highly recommended** otherwise **everyone in your network can log your credentials**.
 
