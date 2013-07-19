@@ -1,6 +1,6 @@
 **This API is deprecated, please get your app working with the 1.2 API**
 
-The News app uses the [OCS API](http://www.freedesktop.org/wiki/Specifications/open-collaboration-services).
+The **News app 1.0** uses the [OCS API](http://www.freedesktop.org/wiki/Specifications/open-collaboration-services).
 
 ## Authentication & Basics
 Because REST is stateless you have to send user and password each time you access the API. Therefore running ownCloud **with SSL is highly recommended** otherwise **everyone in your network can log your credentials**:
