@@ -68,6 +68,7 @@ Only the name can be updated
 * **Return codes**:
  * **HTTP 409**: If the folder name does already exist
  * **HTTP 404**: If the folder does not exist
+ * **HTTP 422**: If the folder name is invalid (for instance empty)
 * **Returns**: nothing
 
 ## Mark items of a folder as read
