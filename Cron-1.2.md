@@ -20,6 +20,15 @@ To enable people to write their own update scripts, API routes have been created
 }
 ```
 
+## Trigger cleanup
+This is used to clean up the database. It removes old read articles which are not starred and deletes folders and feeds that are marked for deletion
+
+* **Status**: Implemented in 1.203
+* **Method**: GET
+* **Route**: /feeds/cleanup
+* **Returns**: Nothing
+
+
 ## Trigger a feed update
 
 * **Status**: Implemented in 1.203
