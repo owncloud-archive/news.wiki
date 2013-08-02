@@ -19,3 +19,19 @@ To enable people to write their own update scripts, API routes have been created
   ]
 }
 ```
+
+## Trigger a feed update
+
+* **Status**: Implemented in 1.203
+* **Method**: GET
+* **Route**: /feeds/update
+* **Parameters**: 
+```js
+{
+  "userId": "john",
+  "feedId": 3
+}
+```
+* **Return codes**:
+ * **HTTP 404**: If the feed does not exist
+* **Returns**: Nothing
