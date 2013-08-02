@@ -25,7 +25,7 @@ This is used to clean up the database. It removes old read articles which are no
 
 * **Status**: Implemented in 1.203
 * **Method**: GET
-* **Route**: /feeds/cleanup
+* **Route**: /cleanup
 * **Returns**: Nothing
 
 
