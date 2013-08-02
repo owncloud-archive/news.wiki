@@ -58,5 +58,4 @@ This is used to clean up the database. It removes old read articles which are no
 ```
 * **Return codes**:
  * **HTTP 404**: If the feed does not exist
- * **HTTP 422**: If there was an error updating the feed
 * **Returns**: Nothing
