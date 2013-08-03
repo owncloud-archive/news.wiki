@@ -20,6 +20,7 @@ To enable people to write their own update scripts, API routes have been created
 ## Get feed ids and usernames for all feeds
 
 * **Status**: Implemented in 1.203
+* **Authentication**: Requires admin user
 * **Method**: GET
 * **Route**: /feeds/all
 * **Parameters**: none
@@ -39,6 +40,7 @@ To enable people to write their own update scripts, API routes have been created
 This is used to clean up the database. It removes old read articles which are not starred and deletes folders and feeds that are marked for deletion
 
 * **Status**: Implemented in 1.203
+* **Authentication**: Requires admin user
 * **Method**: GET
 * **Route**: /cleanup
 * **Returns**: Nothing
@@ -47,6 +49,7 @@ This is used to clean up the database. It removes old read articles which are no
 ## Trigger a feed update
 
 * **Status**: Implemented in 1.203
+* **Authentication**: Requires admin user
 * **Method**: GET
 * **Route**: /feeds/update
 * **Parameters**: 
