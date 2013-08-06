@@ -1,4 +1,4 @@
-ownCloud does not require people to install threading or multiprocessing libraries. Because the feed update process is mainly limitted by I/O, paralell fetching of RSS feed updates can speed up the updating process a lot. 
+ownCloud does not require people to install threading or multiprocessing libraries. Because the feed update process is mainly limited by I/O, parallell fetching of RSS feed updates can speed up the updating process a lot. 
 
 To run the updates via an external threaded script the cron updater has to be disabled. To do that open **dependencyinjection/dicontainer.php** and set:
 
