@@ -5,7 +5,7 @@
 * **Parameters**: 
 ```js
 {
-  "batchSize": 10, //  the number of items that should be returned
+  "batchSize": 10, //  the number of items that should be returned, defaults to 20
   "offset": 30, // only return older (lower than equal that id) items than the one with id 30
   "type": 1, // the type of the query (Feed: 0, Folder: 1, Starred: 2, All: 3)
   "id": 12, // the id of the folder or feed, Use 0 for Starred and All
