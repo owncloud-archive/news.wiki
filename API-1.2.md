@@ -30,6 +30,7 @@ It is recommended though that you use the following convention:
 * **POST**: parameters as JSON in the request body
 * **PUT**: parameters as JSON in the request body
 * **DELETE**: parameters as JSON in the request body
+
 ## Output
 The output is JSON. 
 
