@@ -11,8 +11,27 @@ All defined routes in the Specification are appended to this url. To access all 
 
     https://user:password@yourowncloud.com/index.php/apps/news/api/v1-2/feeds
 
+## Input
+In general the input parameters can be in the URL or request body, the App Framework doesnt differentiate between them.
+
+So JSON in the request body like:
+```js
+{
+  "id": 3
+}
+```
+will be treated the same as
+
+    /?id=3
+
+It is recommended though that you use the following convention:
+
+* **GET**: parameters in the URL
+* **POST**: parameters as JSON in the request body
+* **PUT**: parameters as JSON in the request body
+* **DELETE**: parameters as JSON in the request body
 ## Output
-The output defaults to JSON. If you need XML feel free to contact us and contribute, it should not be hard to do.
+The output is JSON. 
 
 ## Specification
 * [Generic](Generic-1.2)
