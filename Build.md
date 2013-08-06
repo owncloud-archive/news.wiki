@@ -1,5 +1,3 @@
-# Building the package
-
 To build the app simply run:
 
     make
