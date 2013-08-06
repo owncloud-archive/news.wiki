@@ -1,0 +1,1 @@
+We dont know of any stable desktop clients yet.
