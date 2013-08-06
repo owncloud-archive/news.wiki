@@ -1,5 +1,4 @@
-## All tests
-To run them execute:
+To run all tests execute:
 
     make test
 
