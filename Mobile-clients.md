@@ -21,9 +21,9 @@
 * **License**: GPL
 
 ## iOS
-* **Status**: Beta
+* **Status**: Version 1.0.4
 * **Author**: [Peter Hedlund](http://peterandlinda.com/)
-* **Link (source)**: [iOCNews](https://github.com/phedlund/iOCNews)
-* **Apple App Store**: coming soon
+* **Link (source)**: [iOCNews](https://github.com/owncloud/news-iOS-App)
+* **Apple App Store**: https://itunes.apple.com/us/app/iocnews/id683859706?ls=1&mt=8
 * **Bugtracker**: [https://github.com/phedlund/iOCNews/issues](https://github.com/phedlund/iOCNews/issues)
 * **License**: BSD
