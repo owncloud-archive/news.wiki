@@ -15,24 +15,11 @@ Then start your updater script:
 
     python3 bin/updater --user USERNAME --password PASSWORD http://yourcloud.com
 
-If you want to use it as a cronjob, you can use a definition like this one:
-
-```bash
-# /etc/cron.d/owncloud-news: crontab entries for owncloud news updates
-
-USER=<Your admin user>
-PASS=<Your admin password>
-URL=<Your URL>
-PATH=<Your local owncloud path>
-
-*/15 * * * *       www-data    cd $PATH/apps/news/ && python3 bin/updater.py --runonce --user $USER --password $PASS $URL
-
-# EOF
-```
-
 To get an overview over all available commands run:
 
     python3 bin/updater -h
+
+Using the script as a cronjob is possible with the **--runonce** parameter but is highly discouraged.
 
 # Create your own updater script
 
