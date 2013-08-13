@@ -19,8 +19,6 @@ To get an overview over all available commands run:
 
     python3 bin/updater -h
 
-Using the script as a cronjob is possible with the **--runonce** parameter but is highly discouraged.
-
 # Create your own updater script
 
 To enable people to write their own update scripts, API routes have been created.
