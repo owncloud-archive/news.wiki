@@ -13,11 +13,11 @@ $this['useCronUpdates'] = false;
 
 Then start your updater script:
 
-    python3 bin/updater --user USERNAME --password PASSWORD http://yourcloud.com
+    python3 bin/updater.py --user USERNAME --password PASSWORD http://yourcloud.com
 
 To get an overview over all available commands run:
 
-    python3 bin/updater -h
+    python3 bin/updater.py -h
 
 # Create your own updater script
 
