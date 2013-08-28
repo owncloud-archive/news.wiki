@@ -32,3 +32,37 @@ class YourEnhancer extends ArticleEnhancer {
 
 }
 ```
+
+To hook it up, open **dependencyinjection/dicontainer.php**,
+
+add the namespace on top:
+```
+<?php
+
+use \OCA\News\Utility\ArticleEnhancer\YourEnhancer;
+
+```
+
+Then create the enhancer factory method and hook it up in the enhancer:
+
+```
+<?php
+		$this['Enhancer'] = $this->share(function($c){
+			$enhancer = new Enhancer();
+
+			// register fetchers in order
+			// the most generic enhancer should be the last one
+			$enhancer->registerEnhancer($c['CyanideAndHappinessEnhancer']);
+			$enhancer->registerEnhancer($c['YourEnhancer']);
+			$enhancer->registerEnhancer($c['DefaultEnhancer']);
+
+			return $enhancer;
+		});
+
+		$this['YourEnhancer'] = $this->share(function($c){
+			return new YourEnhancer(
+				$c['SimplePieFileFactory'],
+				$c['HTMLPurifier'],
+				$c['feedFetcherTimeout']
+			);
+		});
