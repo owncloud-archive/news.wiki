@@ -45,7 +45,7 @@ use \OCA\News\Utility\ArticleEnhancer\YourEnhancer;
 
 Then create the enhancer factory method and hook it up in the enhancer:
 
-```
+```php
 <?php
 		$this['Enhancer'] = $this->share(function($c){
 			$enhancer = new Enhancer();
