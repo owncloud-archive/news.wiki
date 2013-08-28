@@ -49,13 +49,9 @@ Then create the enhancer factory method and hook it up in the enhancer:
 <?php
 $this['Enhancer'] = $this->share(function($c){
 	$enhancer = new Enhancer();
-
-	// register fetchers in order
-	// the most generic enhancer should be the last one
-	$enhancer->registerEnhancer($c['CyanideAndHappinessEnhancer']);
-	$enhancer->registerEnhancer($c['YourEnhancer']);
-	$enhancer->registerEnhancer($c['DefaultEnhancer']);
-
+        // first parameter is the url, define this without http(s) and www, this will be handled 
+        // automatically for you
+	$enhancer->registerEnhancer('yoururl.com', $c['YourEnhancer']);
 	return $enhancer;
 });
 
