@@ -47,22 +47,23 @@ Then create the enhancer factory method and hook it up in the enhancer:
 
 ```php
 <?php
-		$this['Enhancer'] = $this->share(function($c){
-			$enhancer = new Enhancer();
+$this['Enhancer'] = $this->share(function($c){
+	$enhancer = new Enhancer();
 
-			// register fetchers in order
-			// the most generic enhancer should be the last one
-			$enhancer->registerEnhancer($c['CyanideAndHappinessEnhancer']);
-			$enhancer->registerEnhancer($c['YourEnhancer']);
-			$enhancer->registerEnhancer($c['DefaultEnhancer']);
+	// register fetchers in order
+	// the most generic enhancer should be the last one
+	$enhancer->registerEnhancer($c['CyanideAndHappinessEnhancer']);
+	$enhancer->registerEnhancer($c['YourEnhancer']);
+	$enhancer->registerEnhancer($c['DefaultEnhancer']);
 
-			return $enhancer;
-		});
+	return $enhancer;
+});
 
-		$this['YourEnhancer'] = $this->share(function($c){
-			return new YourEnhancer(
-				$c['SimplePieFileFactory'],
-				$c['HTMLPurifier'],
-				$c['feedFetcherTimeout']
-			);
-		});
+$this['YourEnhancer'] = $this->share(function($c){
+	return new YourEnhancer(
+		$c['SimplePieFileFactory'],
+		$c['HTMLPurifier'],
+		$c['feedFetcherTimeout']
+	);
+});
+```
