@@ -17,6 +17,6 @@ This enables you to directly extract the article from the html page. Useful to e
 * [Writing full article fetchers](wiki/own-fetchers)
 
 Currently supported websites include:
-* Cyanide & Happiness Comics from explosm.net
+* **explosm.net**: Cyanide & Happiness Comics
 
 **If you've written your own, please consider sending a pull request!**
