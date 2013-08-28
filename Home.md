@@ -11,3 +11,10 @@ Documentation for people who want to integrate their apps with ownCloud News
 Documentation for developers of the ownCloud News app
 * [Running Tests](wiki/tests)
 * [Building the package](wiki/build)
+
+## Full article fetchers
+This enables you to directly extract the article from the html page. Useful to enhance feeds that only provide a link to the article content by fetching the article content directly from the page
+* [Writing full article fetchers](wiki/own-fetchers)
+
+Currently supported websites include:
+* Cyanide & Happiness Comics from explosm.net
