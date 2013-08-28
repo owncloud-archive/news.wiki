@@ -25,7 +25,7 @@ class YourEnhancer extends ArticleEnhancer {
 			$purifier,
 			$fileFactory,
 			'/explosm.net\/comics/', // only match urls with explosm.net/comics
-			'//*[@id=\'maincontent\']/div[2]/div', // gets the div with the image
+			"//*[@id='maincontent']/div[2]/div", // gets the div with the image
 			$timeout
 		);
 	}
