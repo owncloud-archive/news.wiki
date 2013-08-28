@@ -49,8 +49,8 @@ Then create the enhancer factory method and hook it up in the enhancer:
 <?php
 $this['Enhancer'] = $this->share(function($c){
 	$enhancer = new Enhancer();
-        // first parameter is the url, define this without http(s) and www, this will be handled 
-        // automatically for you
+        // first parameter is the url of the feed, define this without http(s) and www
+        // this will be handled automatically for you
 	$enhancer->registerEnhancer('yoururl.com', $c['YourEnhancer']);
 	return $enhancer;
 });
