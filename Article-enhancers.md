@@ -36,7 +36,7 @@ class YourEnhancer extends ArticleEnhancer {
 To hook it up, open **dependencyinjection/dicontainer.php**,
 
 add the namespace on top:
-```
+```php
 <?php
 
 use \OCA\News\Utility\ArticleEnhancer\YourEnhancer;
