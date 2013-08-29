@@ -5,7 +5,7 @@ The Superclass handels all the HTTP requests and expects the following parents i
 * **$purifier**: an instance of HTMLPurifier to prevent XSS from the fetched article
 * **$fileFactory**: an instance of the SimplePieFileFactory which allows to create an HTTP request
 * **$regexXPathPair**: an associative array containing regex to match the url and the xpath that should be used for it to extract the page
-* **$maximumTimeout**: The maximum timeout for a request to the website
+* **$maximumTimeout**: The maximum timeout for a request to the website, defaults to 10 seconds
 
 The following example fetches comics directly from eplosm.net:
 
