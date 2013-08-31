@@ -30,6 +30,7 @@ Creates a new folder and returns a new folder object
 ```
 * **Return codes**:
  * **HTTP 409**: If the folder exists already
+ * **HTTP 422**: If the folder name is invalid (for instance empty)
 * **Returns**:
 ```js
 {
