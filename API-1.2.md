@@ -11,6 +11,34 @@ All defined routes in the Specification are appended to this url. To access all 
 
     https://user:password@yourowncloud.com/index.php/apps/news/api/v1-2/feeds
 
+### Accessing API from a web application
+
+News 1.401 implements CORS which allows web applications to access the API. An example request in jQuery would look like this:
+
+```js
+$.ajax({
+	type: 'GET',
+	url: 'https://yourowncloud.com/index.php/apps/news/api/v1-2/version',
+	contentType: 'application/json',
+	xhrFields: {
+		widthCredentials: true
+	},
+	success: function (response) {
+		// handle success
+	},
+	error: function () {
+		// handle errors
+	},
+	beforeSend: function (xhr) {
+		var username = 'john';
+		var password = 'doe';
+		var auth = btoa(username + ':' + password);
+		xhr.setRequestHeader('Authorization', 'Basic ' + btoa(auth));
+	}
+});
+```
+
+
 ## Input
 In general the input parameters can be in the URL or request body, the App Framework doesnt differentiate between them.
 
