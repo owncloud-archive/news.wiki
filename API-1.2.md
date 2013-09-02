@@ -13,7 +13,7 @@ All defined routes in the Specification are appended to this url. To access all 
 
 ### Accessing API from a web application
 
-News 1.401 implements CORS which allows web applications to access the API. An example request in jQuery would look like this:
+**News 1.401** implements CORS which allows web applications to access the API. An example request in jQuery would look like this:
 
 ```js
 $.ajax({
