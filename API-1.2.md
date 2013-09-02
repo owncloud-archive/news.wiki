@@ -33,7 +33,7 @@ $.ajax({
 		var username = 'john';
 		var password = 'doe';
 		var auth = btoa(username + ':' + password);
-		xhr.setRequestHeader('Authorization', 'Basic ' + btoa(auth));
+		xhr.setRequestHeader('Authorization', 'Basic ' + auth);
 	}
 });
 ```
