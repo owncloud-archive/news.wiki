@@ -54,7 +54,7 @@ This is used to clean up the database. It deletes folders and feeds that are mar
 
 ## Trigger a feed update
 
-* **Status**: Implemented in 1.203
+* **Status**: Implemented in 1.601
 * **Authentication**: Requires admin user
 * **Method**: GET
 * **Route**: /feeds/update
@@ -72,7 +72,7 @@ This is used to clean up the database. It deletes folders and feeds that are mar
 ## Trigger cleanup after update
 This is used to clean up the database. It removes old read articles which are not starred
 
-* **Status**: Implemented in 1.203
+* **Status**: Implemented in 1.601
 * **Authentication**: Requires admin user
 * **Method**: GET
 * **Route**: /cleanup/after-update
