@@ -45,7 +45,7 @@ To enable people to write their own update scripts, API routes have been created
 ## Trigger cleanup before update
 This is used to clean up the database. It deletes folders and feeds that are marked for deletion
 
-* **Status**: Implemented in 1.203
+* **Status**: Implemented in 1.601
 * **Authentication**: Requires admin user
 * **Method**: GET
 * **Route**: /cleanup/before-update
