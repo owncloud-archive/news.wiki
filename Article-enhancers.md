@@ -1,67 +1,19 @@
-To write an article enhancer you first need to create a subclass of ArticleEnhancer in **utility/articleenhancer/yourenhancer.php**. 
+To write an article enhancer open **utility/articleenhancer/enhancers.json**
 
-The Superclass handels all the HTTP requests and expects the following parents in the parent constructor:
+The file looks like this:
 
-* **$purifier**: an instance of HTMLPurifier to prevent XSS from the fetched article
-* **$fileFactory**: an instance of the SimplePieFileFactory which allows to create an HTTP request
-* **$regexXPathPair**: an associative array containing regex to match the url and the xpath that should be used for it to extract the page
-* **$maximumTimeout**: The maximum timeout for a request to the website, defaults to 10 seconds
-
-The following example fetches comics directly from explosm.net:
-
-```php
-<?php
-
-namespace OCA\News\Utility\ArticleEnhancer;
-
-use \OCA\News\Utility\SimplePieFileFactory;
-
-class YourEnhancer extends ArticleEnhancer {
-
-	public function __construct(SimplePieFileFactory $fileFactory, $purifier,
-	                            $timeout){
-		parent::__construct(
-			$purifier,
-			$fileFactory,
-			array(
-				'/explosm.net\/comics/' => "//*[@id='maincontent']/div[2]/div",
-				'/explosm.net\/show/' => "//*[@id='videoPlayer']/iframe"
-			), 
-			$timeout
-		);
+```json
+{
+	"explosm.net": {
+		"%explosm.net/comics%": "//*[@id='maincontent']/div[2]/div/img",
+		"%explosm.net/show%": "//*[@id='videoPlayer']/iframe"
+	},
+	"leasticoulddo.com": {
+		"%feedproxy.google.com/~r/LICD%": "//*[@id='comic-img']/a/img | //*[@id='comic-img']/img"
 	}
-
-
 }
 ```
 
-To hook it up, open **dependencyinjection/dicontainer.php**,
+The first parameter is the full domain of the feed without the protocol (no http, https or www inside the url) and without traling slash. The domain is taken from the **\<link>** attribute in the feed's RSS feed. 
 
-add the namespace on top:
-```php
-<?php
-
-use \OCA\News\Utility\ArticleEnhancer\YourEnhancer;
-
-```
-
-Then create the enhancer factory method and hook it up in the enhancer:
-
-```php
-<?php
-$this['Enhancer'] = $this->share(function($c){
-	$enhancer = new Enhancer();
-        // first parameter is the url of the feed, define this without http(s) and www
-        // this will be handled automatically for you
-	$enhancer->registerEnhancer('yoururl.com', $c['YourEnhancer']);
-	return $enhancer;
-});
-
-$this['YourEnhancer'] = $this->share(function($c){
-	return new YourEnhancer(
-		$c['SimplePieFileFactory'],
-		$c['HTMLPurifier'],
-		$c['feedFetcherTimeout']
-	);
-});
-```
+The second level contains pairs of regex and xpath statements. The regex is matched against the article's url that it links to when you open it. The xpath that belongs to it extracts the interesting pieces from the website. You can 
