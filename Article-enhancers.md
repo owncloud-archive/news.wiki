@@ -40,4 +40,4 @@ The first parameter is the full domain of the feed without the protocol (no http
 
 The second level key is the regex that determines, if an article should be enhanced based on its URL. 
 
-The third level contains pairs of regex and replace statements. Those are passed to PHPs **preg_replace** (e.g. preg_replace(key, value, body))
+The third level contains pairs of regex and replace statements. Those are passed to PHPs (preg_replace)[http://php.net/manual/en/function.preg-replace.php] (e.g. preg_replace(key, value, body))
