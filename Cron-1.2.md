@@ -11,7 +11,7 @@ to
 $this['useCronUpdates'] = false;
 ```
 
-Then start your updater script:
+Then start your updater script (USERNAME must be a user with admin rights):
 
     python3 bin/updater.py --user USERNAME --password PASSWORD http://yourcloud.com
 
