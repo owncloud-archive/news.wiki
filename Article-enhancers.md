@@ -1,7 +1,7 @@
 There are various types of enhancers that allow you to replace or fetch from news sites.
 
 ## XPathEnhancer
-An XPathEnhancer extracts additional content from the website. This is useful for feeds that only ship titles and want you to visit their site to read the content. Keep in mind that for each new article, an HTTP reqeust needs to be made to fetch the page content. This can be very slow. To write an xpath article enhancer open **articleenhancer/xpathenhancers.json**
+An XPathEnhancer extracts additional content from the website. This is useful for feeds that only ship titles and want you to visit their site to read the content. Keep in mind that for each new article, an HTTP request needs to be made to fetch the page content. This can be very slow. To write an xpath article enhancer open **articleenhancer/xpathenhancers.json**
 
 The file looks like this:
 
