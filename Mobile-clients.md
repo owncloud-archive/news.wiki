@@ -14,10 +14,9 @@
 * **License**: MIT
 * **Bugtracker**: [https://github.com/jeena/feedmonkey/issues](https://github.com/jeena/feedmonkey/issues)
 
-https://github.com/jeena/FeedMonkey
-
-
 ## Android
+
+### News-Android-App
 * **Status**: Beta
 * **Author**: [David Luhmer](https://github.com/David-Development)
 * **Link (source)**: [Owncloud News Reader](http://david-luhmer.de/wordpress/?p=126)
