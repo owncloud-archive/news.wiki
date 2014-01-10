@@ -46,3 +46,12 @@
 * **Nokia Store**: http://store.ovi.com/content/395913
 * **Bugtracker**: [https://github.com/Buschtrommel/ocNews/issues](https://github.com/Buschtrommel/ocNews/issues)
 * **License**: GPL
+
+## Windows Phone
+### fastReader
+* **Status**: Version 1.6.0
+* **Windows Phone Store**: [http://www.windowsphone.com/en-us/store/app/fastreader/e55e696d-aa45-4a49-bb1c-a1fc7fdabec1](http://www.windowsphone.com/en-us/store/app/fastreader/e55e696d-aa45-4a49-bb1c-a1fc7fdabec1)
+* **Author**: Arne Schmid (info@pointcode.de)
+* **Link (source)**: (no public source available)
+* **License**: Closed Source
+* **Bugtracker**: (not yet available)
