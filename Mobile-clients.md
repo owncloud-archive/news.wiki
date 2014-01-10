@@ -1,9 +1,21 @@
 ## FirefoxOS
+### News mobile
 * **Status**: In development
 * **Author**: [Bernhard Posselt](https://github.com/Raydiation)
 * **Link (source)**: [https://github.com/owncloud/news-mobile](https://github.com/owncloud/news-mobile)
 * **License**: AGPL
 * **Bugtracker**: [https://github.com/owncloud/news-mobile/issues](https://github.com/owncloud/news-mobile/issues)
+
+### FeedMonkey
+* **Status**: Published
+* **Author**: [Jeena Paradies](https://github.com/jeena)
+* **Link**: https://marketplace.firefox.com/app/feedmonkey/
+* **Source code**: [https://github.com/jeena/FeedMonkey](https://github.com/jeena/FeedMonkey)
+* **License**: MIT
+* **Bugtracker**: [https://github.com/jeena/feedmonkey/issues](https://github.com/jeena/feedmonkey/issues)
+
+https://github.com/jeena/FeedMonkey
+
 
 ## Android
 * **Status**: Beta
