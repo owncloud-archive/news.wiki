@@ -40,10 +40,12 @@
 * **License**: BSD
 
 ## MeeGo 1.2 Harmattan (Nokia N9)
-* **Status**: Version 1.3.1
+### ocNews
+* **Status**: Version 1.4.1
 * **Author**: [Buschtrommel](http://ocnews.buschmann23.de/)
 * **Link (source)**: coming soon
 * **Nokia Store**: http://store.ovi.com/content/395913
+* **OpenRepos.net**: https://openrepos.net/content/buschtrommel/ocnews
 * **Bugtracker**: [https://github.com/Buschtrommel/ocNews/issues](https://github.com/Buschtrommel/ocNews/issues)
 * **License**: GPL
 
@@ -55,3 +57,12 @@
 * **Link (source)**: (no public source available)
 * **License**: Closed Source
 * **Bugtracker**: (not yet available)
+
+## Jolla Sailfish OS
+### ocNews
+* **Status**: Version 1.4.1
+* **Author**: [Buschtrommel](http://ocnews.buschmann23.de/)
+* **Link (source)**: coming soon
+* **OpenRepos.net**: https://openrepos.net/content/buschtrommel/ocnews
+* **Bugtracker**: [https://github.com/Buschtrommel/ocNews/issues](https://github.com/Buschtrommel/ocNews/issues)
+* **License**: GPL
