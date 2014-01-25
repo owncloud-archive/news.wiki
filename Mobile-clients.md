@@ -1,8 +1,9 @@
 ## FirefoxOS
-### News mobile
-* **Status**: In development
-* **Author**: [Bernhard Posselt](https://github.com/Raydiation)
-* **Link (source)**: [https://github.com/owncloud/news-mobile](https://github.com/owncloud/news-mobile)
+### News
+* **Status**: Published
+* **Author**: [Ilija Lazarevic](https://github.com/ikacikac)
+* **Link**: https://marketplace.firefox.com/app/owncloudnews/
+* **Source code**: [https://github.com/owncloud/news-mobile](https://github.com/owncloud/news-mobile)
 * **License**: AGPL
 * **Bugtracker**: [https://github.com/owncloud/news-mobile/issues](https://github.com/owncloud/news-mobile/issues)
 
