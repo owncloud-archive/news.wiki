@@ -85,6 +85,21 @@ Deletes a feed with the id feedId and all of its  items
  * **HTTP 404**: If the feed does not exist
 * **Returns**: nothing
 
+## Rename a feed
+
+* **Status**: Implemented
+* **Method**: PUT
+* **Route**: /feeds/{feedId}/rename
+* **Parameters**: 
+```js
+{
+  "feedTitle": 'New Title'
+}
+```
+* **Return codes**:
+ * **HTTP 404**: If the feed does not exist
+* **Returns**: nothing
+
 ## Mark items of a feed as read
 
 * **Status**: Implemented
