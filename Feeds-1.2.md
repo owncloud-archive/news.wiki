@@ -87,7 +87,7 @@ Deletes a feed with the id feedId and all of its  items
 
 ## Rename a feed
 
-* **Status**: Implemented
+* **Status**: Implemented in 1.807
 * **Method**: PUT
 * **Route**: /feeds/{feedId}/rename
 * **Parameters**: 
