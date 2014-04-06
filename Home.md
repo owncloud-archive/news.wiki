@@ -15,6 +15,6 @@ Documentation for developers of the ownCloud News app
 ### Article enhancers
 This enables you to directly extract the article from the html page. Useful to enhance feeds that only provide a link to the article content by fetching the article content directly from the page
 * [Writing article enhancers](wiki/Article-Enhancers)
-* [Article Enhancers Wish List](wiki/Article-Enhancers-WishList)
+* [Article Enhancers Wish List](wiki/Article-Enhancers-Wish-List)
 
 **If you've written your own, please consider sending a pull request!**
