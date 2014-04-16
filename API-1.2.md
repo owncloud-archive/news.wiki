@@ -37,7 +37,40 @@ $.ajax({
 	}
 });
 ```
-
+An example with AngularJS would look like this:
+```js
+angular.module('YourApp', [])
+    .config(['$httpProvider', '$provide', function ($httpProvider, $provide) {
+        $provide.factory('AuthInterceptor', ['Credentials', '$q', function (Credentials, $q) {
+            return {
+                request: function (config) {
+                    // only set auth headers if url matches the api url
+                    if(config.url.indexOf(Credentials.url) === 0) {
+                        auth = btoa(Credentials.userName + ':' + Credentials.password);
+                        config.headers['Authorization'] = 'Basic ' + auth;
+                    }
+                    return config || $q.when(config);
+                }
+            };
+        }]);
+        $httpProvider.interceptors.push('AuthInterceptor');
+    }])
+    .factory('Credentials', function () {
+        return {
+            userName: 'user',
+            password: 'password',
+            url: 'https://yourowncloud.com/index.php/apps/news/api'
+        };
+    })
+    .run(['$http', function($http) {
+        $http({
+            method: 'GET',
+            url: 'https://yourowncloud.com/index.php/apps/news/api/v1-2/version'
+        }).success(function (data) {
+            console.log(data);
+        });
+    }]);
+```
 
 ## Input
 In general the input parameters can be in the URL or request body, the App Framework doesnt differentiate between them.
