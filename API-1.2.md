@@ -67,7 +67,9 @@ angular.module('YourApp', [])
             method: 'GET',
             url: 'https://yourowncloud.com/index.php/apps/news/api/v1-2/version'
         }).success(function (data, status, header, config) {
-            console.log(data);
+            // handle success
+        }).error(function (data, status, header, config) {
+            // handle error
         });
     }]);
 ```
