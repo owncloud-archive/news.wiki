@@ -10,6 +10,9 @@ to
 ```js
 useCronUpdates = false
 ```
+First install the **requests** library that the updater depends on:
+
+    sudo pip install -r bin/requirements.txt
 
 Then start your updater script (USERNAME must be a user with admin rights):
 
