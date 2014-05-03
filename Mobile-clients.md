@@ -42,7 +42,7 @@
 
 ## MeeGo 1.2 Harmattan (Nokia N9)
 ### ocNews
-* **Status**: Published, Version 1.8.0
+* **Status**: Published
 * **Author**: [Buschtrommel](http://ocnews.buschmann23.de/)
 * **Link (source)**: https://github.com/Buschtrommel/ocNews
 * **Nokia Store**: http://store.ovi.com/content/395913
@@ -61,7 +61,7 @@
 
 ## Jolla Sailfish OS
 ### ocNews
-* **Status**: Published, Version 1.8.0
+* **Status**: Published
 * **Author**: [Buschtrommel](http://ocnews.buschmann23.de/)
 * **Link (source)**: https://github.com/Buschtrommel/ocNews
 * **OpenRepos.net**: https://openrepos.net/content/buschtrommel/ocnews-sailfishos
