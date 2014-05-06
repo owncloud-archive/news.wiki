@@ -5,11 +5,17 @@ Because REST is stateless you have to send user and password each time you acces
 
 The base URL for all calls is:
 
-    https://user:password@yourowncloud.com/index.php/apps/news/api/v1-2/
+    https://yourowncloud.com/index.php/apps/news/api/v1-2/
 
 All defined routes in the Specification are appended to this url. To access all feeds for instance use this url:
 
-    https://user:password@yourowncloud.com/index.php/apps/news/api/v1-2/feeds
+    https://yourowncloud.com/index.php/apps/news/api/v1-2/feeds
+
+Credentials need to be passed as an HTTP header using [HTTP basic auth](https://en.wikipedia.org/wiki/Basic_access_authentication#Client_side):
+
+    Authorization: Basic $CREDENTIALS
+
+where $CREDENTIALS is a base64(USER:PASSWORD)
 
 ### Accessing API from a web application
 
