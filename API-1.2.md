@@ -15,7 +15,9 @@ Credentials need to be passed as an HTTP header using [HTTP basic auth](https://
 
     Authorization: Basic $CREDENTIALS
 
-where $CREDENTIALS is a base64(USER:PASSWORD)
+where $CREDENTIALS is:
+
+    base64(USER:PASSWORD)
 
 ### Accessing API from a web application
 
