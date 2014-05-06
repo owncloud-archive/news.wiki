@@ -11,9 +11,7 @@ In addition to the basic structure you also want to make sure that the News app 
 	<?php 	
 	namespace MyNewsPlugin;
 
-	use \OCA\AppFramework\Core\API;
-
-	if (\OCP\App::isEnabled('news') && \OCP\App::isEnabled('appframework')) {
+	if (\OCP\App::isEnabled('news'))) {
 
 		// your code here
 
@@ -25,43 +23,43 @@ A serverside plugin is a plugin that uses the same infrastructure as the news ap
 
 Its very easy to interface with the News app. Because all Classes are registered in the **news/dependencyinjection/dicontainer.php** it takes almost no effort to use the same infrastructure.
 
-Since you dont want to extend the app but use its resources, its advised that you dont inherit from the **DIContainer** class but rather include it in your own container in **my_news_plugin/dependencyinjection/dicontainer.php**:
+Since you dont want to extend the app but use its resources, its advised that you dont inherit from the **DIContainer** class but rather include it in your own container in **my_news_plugin/appinfo/application.php**:
 
 ```php
 
-	<?php 
-	namespace OCA\MyNewsPlugin\DependencyInjection;
+    <?php 
+    namespace OCA\MyNewsPlugin\AppInfo;
 
-	use \OCA\AppFramework\DependencyInjection\DIContainer as BaseContainer;
-	use \OCA\News\DependencyInjection\DIContainer as NewsContainer;
+    use \OCP\AppFramework\App;
+    use \OCA\News\App\News;
 
-	class DIContainer extends BaseContainer {
+    class Application extends App {
 
 
-		/**
-		 * Define your dependencies in here
-		 */
-		public function __construct () {
-			// tell parent container about the app name
-			parent::__construct('my_news_plugin');
+        /**
+         * Define your dependencies in here
+         */
+        public function __construct (array $urlParams=array()) {
+            parent::__construct('mynewsplugin', $urlParams);
 
-			$this['NewsContainer'] = $this->share(function ($c) {
-				// make the newscontainer available in your app
-				return new NewsContainer();
-			});
+            $container = $this->getContainer();
 
-			$this['YourController'] = $this->share(function ($c) {
-				// use the feedbusinesslayer from the news app
-				// you can use all defined classes but its recommended that you 
-				// stick to the mapper and businesslayer classes since they are less
-				// likely to change
-				// also dont use controllers from the news app!
-				return new YourController($c['NewsContainer']['FeedBusinessLayer']);
-			});
-		}
+            $container->registerService('NewsContainer', function($c) {
+                return new News();
+            });
 
-		
-	}
+            $container->registerService('YourController', function($c) {
+                // use the feedbusinesslayer from the news app
+                // you can use all defined classes but its recommended that you 
+                // stick to the mapper and businesslayer classes since they are less
+                // likely to change
+                // also dont use controllers from the news app!
+                return new YourController($c['NewsContainer']['FeedBusinessLayer']);
+            });
+        }
+
+        
+    }
 ```
 Using this method you can basically access all the functionality of the news app in your own app.
 
@@ -75,16 +73,11 @@ To add a simple script create the script in the **my_news_plugin/js/script.js**,
 ```php
 	
 	<?php 
-	namespace MyNewsPlugin;
+	namespace MyNewsPlugin\AppInfo;
 
-	use \OCA\AppFramework\Core\API;
-
-	if (\OCP\App::isEnabled('news') && \OCP\App::isEnabled('appframework')) {
-
-		$api = new API('my_news_plugin');
-		$api->addScript('script.js'); // add a script from js/script.js
-		$api->addStyle('style.css'); // add a stylesheet from css/styles.css
-
+	if (\OCP\App::isEnabled('news')) {
+		\OCP\Util::addScript('mynewsplugin', 'script.js'); // add a script from js/script.js
+		\OCP\Util::addStyle('mynewsplugin', 'style.css'); // add a stylesheet from css/styles.css
 	}
 ```
 Inside your script you have to make sure that the News app is active. You can do that by using:
