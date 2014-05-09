@@ -28,9 +28,6 @@ $.ajax({
 	type: 'GET',
 	url: 'https://yourowncloud.com/index.php/apps/news/api/v1-2/version',
 	contentType: 'application/json',
-	xhrFields: {
-		widthCredentials: true
-	},
 	success: function (response) {
 		// handle success
 	},
