@@ -31,7 +31,7 @@ Since you dont want to extend the app but use its resources, its advised that yo
     namespace OCA\MyNewsPlugin\AppInfo;
 
     use \OCP\AppFramework\App;
-    use \OCA\News\App\News;
+    use \OCA\News\AppInfo\Application as News;
 
     class Application extends App {
 
