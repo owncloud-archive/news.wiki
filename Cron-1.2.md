@@ -22,6 +22,13 @@ To get an overview over all available commands run:
 
     python3 bin/updater.py -h
 
+## Self signed certificates
+Should you use a self signed certificate over SSL, first consider getting a free valid cert signed by [startssl.com](startssl.com). If you don't want to get a valid certificate, you need to add it to the installed certs:
+
+    cat /path/to/your/cert/cacert.pem >> /usr/local/lib/python3.2/dist-packages/requests/cacert.pem
+
+The directories might vary depending on your distro and Python version.
+
 # Create your own updater script
 
 To enable people to write their own update scripts, API routes have been created.
