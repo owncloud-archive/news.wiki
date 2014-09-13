@@ -9,7 +9,8 @@
   "offset": 30, // only return older (lower than equal that id) items than the one with id 30
   "type": 1, // the type of the query (Feed: 0, Folder: 1, Starred: 2, All: 3)
   "id": 12, // the id of the folder or feed, Use 0 for Starred and All
-  "getRead": true // if true it returns all items, false returns only unread items
+  "getRead": true, // if true it returns all items, false returns only unread items
+  "oldestFirst": false  // New in 3.002, if true it reverse the sort order
 }
 ```
 * **Returns**:
