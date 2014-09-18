@@ -9,7 +9,7 @@ In addition to the basic structure you also want to make sure that the News app 
 ```php
 
 	<?php 	
-	namespace MyNewsPlugin\AppInfo;
+	namespace OCA\MyNewsPlugin\AppInfo;
 
 	if (\OCP\App::isEnabled('news'))) {
 
