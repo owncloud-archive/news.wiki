@@ -49,12 +49,12 @@ Since you dont want to extend the app but use its resources, its advised that yo
             });
 
             $container->registerService('YourController', function($c) {
-                // use the feedbusinesslayer from the news app
+                // use the feed service from the news app
                 // you can use all defined classes but its recommended that you 
-                // stick to the mapper and businesslayer classes since they are less
+                // stick to the mapper and service classes since they are less
                 // likely to change
                 // also dont use controllers from the news app!
-                return new YourController($c->query('NewsContainer')->query('FeedBusinessLayer'));
+                return new YourController($c->query('NewsContainer')->query('FeedService'));
             });
         }
 
