@@ -1,5 +1,5 @@
 ## FirefoxOS
-### News
+### News Mobile
 * **Status**: Published
 * **Author**: [Ilija Lazarevic](https://github.com/ikacikac)
 * **Link**: https://marketplace.firefox.com/app/owncloudnews/
