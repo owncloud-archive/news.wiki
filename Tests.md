@@ -1,11 +1,9 @@
-To run all tests execute:
-
-    make test
-
 ## PHP Unit tests
-To run them execute:
+Unit testing on the PHP code is done via the framework [PHPUnit](https://github.com/sebastianbergmann/phpunit). To run the tests, execute:
 
-    make unit-tests
+    phpunit tests/
+
+from the root folder of the app.
 
 ## Integration tests
 To run them execute:
