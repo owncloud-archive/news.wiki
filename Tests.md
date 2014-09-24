@@ -5,11 +5,6 @@ Unit testing on the PHP code is done via the framework [PHPUnit](https://github.
 
 from the root folder of the app.
 
-## Integration tests
-To run them execute:
-
-    make integration-tests
-
 ## Acceptance tests
 **Important**: For acceptance tests, a user with the name **test** and password **test** must exist!
 
