@@ -1,6 +1,5 @@
 ## User Documentation
-* [Available Mobile Clients](wiki/mobile-clients)
-* [Available Desktop Clients](wiki/desktop-clients)
+* [Available Clients](https://github.com/owncloud/core/wiki/Apps)
 
 ## 3rdparty Developer Documentation
 Documentation for people who want to integrate their apps with ownCloud News
