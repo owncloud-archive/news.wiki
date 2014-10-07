@@ -1,9 +1,11 @@
-To build the app simply run:
+The packages are created in the **build/artifacts** directory
 
-    make
+# Complete source
 
-Then build the package with:
+Run:
 
     make dist
 
-The package lies in the **build/** directory and is ready to be uploaded to [the App-Store](http://apps.owncloud.com)
+# AppStore minimal build
+
+    make appstore
