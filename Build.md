@@ -16,5 +16,6 @@ In the main directory run:
 
 In the **js/** directory run:
 
+    npm -g install grunt-cli
     npm install
     grunt
