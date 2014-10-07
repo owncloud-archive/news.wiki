@@ -8,7 +8,6 @@ Documentation for people who want to integrate their apps with ownCloud News
 
 ## Developer Documentation
 Documentation for developers of the ownCloud News app
-* [Running Tests](wiki/tests)
 * [Building the package](wiki/build)
 
 ### Article enhancers
