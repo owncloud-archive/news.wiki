@@ -2,10 +2,19 @@ The packages are created in the **build/artifacts** directory
 
 # Complete source
 
-Run:
+In the main directory run:
 
     make dist
 
 # AppStore minimal build
 
+In the main directory run:
+
     make appstore
+
+# Build CSS and JavaScript
+
+In the **js/** directory run:
+
+    npm install
+    grunt
