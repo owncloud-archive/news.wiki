@@ -53,9 +53,6 @@ Creates a new feed and returns the feed
       "folderId": 4,
       "unreadCount": 9,
       "link": "http://theoatmeal.com/"
-      // new in 4.001
-      "lastModified": "Tue, 15 Nov 1994 12:45:26 GMT", // HTTP last modified, defaults to null
-      "etag": "686897696a7c876b7e" // HTTP etag, defaults to null  
     }
   ],
   "newestItemId": 23 // only sent if there are items
