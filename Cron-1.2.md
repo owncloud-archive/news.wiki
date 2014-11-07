@@ -1,6 +1,6 @@
 ownCloud does not require people to install threading or multiprocessing libraries. Because the feed update process is mainly limited by I/O, parallell fetching of RSS feed updates can speed up the updating process a lot. 
 
-To run the updates via an external threaded script the cron updater has to be disabled. To do that open **owncloud/data/news/config/config.ini** set:
+To run the updates via an external threaded script the cron updater has to be disabled. To do that go to the admin section an uncheck the "Use ownCloud cron" checkbox or open **owncloud/data/news/config/config.ini** set:
 
 ```js
 useCronUpdates = true
