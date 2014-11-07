@@ -8,7 +8,7 @@ The API level will change when the following occurs:
 * A field of an object has a different datatype
 * The meaning of an API call changes
 
-The API won't change if:
+The API level won't change if:
 
 * The app version is changed (e.g. 4.0.1.2 instead of 4.0 or 4.001)
 * A new attribute is added (e.g. each item gets a new field "something": 1)
