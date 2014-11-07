@@ -1,5 +1,25 @@
 The **News app 1.2** offers a RESTful API
 
+## API stability contract
+
+The API will change when the following occurs:
+
+* A field of an object is removed
+* A field of an object has a different datatype
+* The meaning of an API call changes
+
+The API won't change if:
+
+* The app version is changed (e.g. 4.0.1.2 instead of 4.0 or 4.001)
+* A new attribute is added (e.g. each item gets a new field "something": 1)
+* The order of the JSON attributes is changed on any level (e.g. "id":3 is not the first field anymore, but the last)
+
+**You have to design your app with these things in mind!**:
+
+* Don't depend on the order of object attributes. In JSON it does not matter where the object attribute is since you access the value by a name, not an index
+* Don't limit your app to the currently available attributes. New ones might be added. If you don't handle them, ignore them
+* Use a library to compare versions, ideally one that uses semantic versioning
+
 ## Authentication & Basics
 Because REST is stateless you have to send user and password each time you access the API. Therefore running ownCloud **with SSL is highly recommended** otherwise **everyone in your network can log your credentials**.
 
