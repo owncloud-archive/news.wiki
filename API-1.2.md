@@ -16,7 +16,7 @@ The API won't change if:
 
 You have to design your app with these things in mind!:
 
-* **Don't depend on the order of object attributes. In JSON it does not matter where the object attribute is since you access the value by a name, not an index**
+* **Don't depend on the order of object attributes. In JSON it does not matter where the object attribute is since you access the value by name, not by index**
 * **Don't limit your app to the currently available attributes. New ones might be added. If you don't handle them, ignore them**
 * **Use a library to compare versions, ideally one that uses semantic versioning**
 
