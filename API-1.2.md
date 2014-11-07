@@ -2,7 +2,7 @@ The **News app 1.2** offers a RESTful API
 
 ## API stability contract
 
-The API will change when the following occurs:
+The API level will change when the following occurs:
 
 * A field of an object is removed
 * A field of an object has a different datatype
