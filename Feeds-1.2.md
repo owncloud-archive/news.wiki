@@ -17,9 +17,6 @@
       "folderId": 4,
       "unreadCount": 9,
       "link": "http://theoatmeal.com/",
-      // new in 4.001
-      "lastModified": 12312312323 // unix timestamp when the feed was the last time updated
-                                  // also gets updated if new items are added to the database
     }, // etc
   ],
   "starredCount": 2,
