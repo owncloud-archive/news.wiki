@@ -123,8 +123,8 @@ It is recommended though that you use the following convention:
 The output is JSON. 
 
 ## Specification
-* [Generic](Generic-1.2)
 * [Folders](Folders-1.2)
 * [Feeds](Feeds-1.2)
 * [Items](Items-1.2)
 * [Cron](Cron-1.2)
+* [Other](Other-1.2)
