@@ -1,5 +1,6 @@
 ## User Documentation
 * [Available Clients](https://github.com/owncloud/core/wiki/Apps)
+* [Custom updater](wiki/Custom-Updater)
 
 ## Developer Documentation
 * [How to write plugins](wiki/How-to-write-Plugins)
