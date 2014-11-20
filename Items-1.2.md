@@ -1,3 +1,13 @@
+## Sanitation
+
+The following attributes are **not sanitized** meaning: including them in your web application can lead to  XSS:
+
+* **title**
+* **author**
+* **url**
+* **enclosureMime**
+* **enclosureLink**
+
 ## Get items
 * **Status**: Implemented
 * **Method**: GET
