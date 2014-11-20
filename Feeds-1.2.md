@@ -1,3 +1,10 @@
+## Sanitation
+
+The following attributes are **not sanitized** meaning: including them in your web application can lead to  XSS:
+
+* **title**
+* **link**
+
 ## Get all feeds
 
 * **Status**: Implemented
