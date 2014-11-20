@@ -19,7 +19,8 @@ The following data structure needs to be returned:
  "Tech": [  // category
   {
    "title": "ownCloud Planet",
-   "url": "http://owncloud.org/news/",
+   "url": "http://owncloud.org/news/",  // link to the page so the user can view it
+   "feed": "http://owncloud.org/feed/",  // optional if the feed can not be extracted from the url
    "description": "ownCloud Planet is a feed aggregator",
    "votes": 3121,  // the higher the vote count, the further up the entry will appear
    "favicon": "http://owncloud.org/wp-content/themes/owncloudorgnew/assets/img/common/favicon.png",  // optional
