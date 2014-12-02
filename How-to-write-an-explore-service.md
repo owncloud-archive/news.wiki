@@ -30,4 +30,4 @@ The following data structure needs to be returned:
 }
 ```
 
-**Do not forget to implement [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), otherwise the request will fail!**
+**Do not forget to implement [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) in your API, otherwise the request will fail!**
