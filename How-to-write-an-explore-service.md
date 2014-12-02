@@ -9,7 +9,7 @@ Therefore you can change the URL in the config/admin interface to point to a dif
 * **Parameters**: 
  * **lang**: The language code (e.g. de-DE or en) for the current user. If none is given you should default to en. This makes it possible to ship feeds to users by language.
 
-exmample request:
+example request:
 
     GET http://myurl/exploreservice.php?lang=en
 
@@ -30,4 +30,4 @@ The following data structure needs to be returned:
 }
 ```
 
-**Do not forget to implement CORS, otherwise the request will fail!**
+**Do not forget to implement [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), otherwise the request will fail!**
