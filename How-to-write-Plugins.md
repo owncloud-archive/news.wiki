@@ -64,37 +64,64 @@ Since you dont want to extend the app but use its resources, its advised that yo
 Using this method you can basically access all the functionality of the news app in your own app.
 
 ## Clientside plugin
-
-A clientside plugin could either be a new interface for the news app or a script that enhances the current app.
-
-### Custom script
-To add a simple script create the script in the **my_news_plugin/js/script.js**, then use this inside your **my_news_plugin/appinfo/app.php**:
+A client side plugin is a plugin that ships additional JavaScript and/or CSS. To register JavaScript or CSS for the News app, simply do the following inside your **mynewsplugin/appinfo/app.php**:
 
 ```php
-	
-	<?php 
-	namespace MyNewsPlugin\AppInfo;
-
-	if (\OCP\App::isEnabled('news')) {
-		\OCP\Util::addScript('mynewsplugin', 'script.js'); // add a script from js/script.js
-		\OCP\Util::addStyle('mynewsplugin', 'style.css'); // add a stylesheet from css/styles.css
-	}
+// check if the News app accepts client plugins
+if (class_exists('OCA\News\Plugin\Client\Plugin')) {
+    // include mynewsplugin/js/script.js
+    OCA\News\Plugin\Client\Plugin::registerScript('mynewsplugin', 'script');
+    
+    // include mynewsplugin/css/style.js
+    OCA\News\Plugin\Client\Plugin::registerStyle('mynewsplugin', 'style');
+}
 ```
-Inside your script you have to make sure that the News app is active. You can do that by using:
 
+This will load your styles/scripts after the News app's styles and scripts are loaded.
+
+### Article action plugin
+An article action is a button that is displayed above the article. This can be used for instance to add Twitter share buttons for each article. Built in and not overwritable actions include starring or keeping an article as unread.
+
+Custom article action plugins are registered like normal client side plugins but need to add but need to register themselves as article action plugins:
+
+**mynewsplugin/js/script.js**
 ```js
-	
-	(function ($, window, undefined) {
-		'use strict';
+(function (window, $, News, OC, undefined) { 
+    'use strict';
 
-		$(window.document).ready(function () {
-			if ($('[ng-app="News"]').length > 0) {
+    News.addArticleAction({
+        id: 'epub',
+        title: 'Export as EPub',
+        onClick: function (event, article) {
+            var url = 'http://fivefilters.org/kindle-it/send.php?context=download' +
+                      '&format=epub&url=' + article.url;
+            window.open(url);
+        }
+    });
 
-				// your code here
-
-			}
-		});
-
-	})(jQuery, window);
+})(window, jQuery, News, OC);
 ```
 
+**mynewsplugin/css/style.css**
+```css
+#article-plugin-epub button {
+    background-image: url('../img/epub.svg');
+}
+```
+
+The **addArticleAction** method expects an object with the following parameters:
+* **id**: A unique id of the plugin. The created \<li> element for the action will get this id at the end of **article-plugin-**, e.g.: id: 'test' will create a \<li> with the id **article-plugin-test**
+* **title**: A title which is added to the \<li> title attribute and which will show on hover
+* **onClick**: An on click callback. The first parameter is a jQuery event, the second parameter is a readonly article object of the current article. The article object has the following attributes:
+    * **id**: the article id in the News database
+    * **url**: the article url it points to
+    * **title**: the article title
+    * **author**: the article author
+    * **pubDate**: the article published date, a unix timestamp
+    * **body**: the html content
+    * **enclosureMime**: if an enclosure is added, this is the mime type
+    * **enclosureLink**: this is the source of the enclosure
+    * **feedId**: the feed id it belongs to
+    * **unread**: if the article is unread (bool)
+    * **starred**: if the article is starred (bool)
+    * **lastModified**: the last modified date 
