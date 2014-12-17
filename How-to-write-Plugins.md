@@ -70,10 +70,10 @@ A client side plugin is a plugin that ships additional JavaScript and/or CSS. To
 // check if the News app accepts client plugins
 if (class_exists('OCA\News\Plugin\Client\Plugin')) {
     // include mynewsplugin/js/script.js
-    OCA\News\Plugin\Client\Plugin::registerScript('mynewsplugin', 'script');
+    \OCA\News\Plugin\Client\Plugin::registerScript('mynewsplugin', 'script');
     
     // include mynewsplugin/css/style.js
-    OCA\News\Plugin\Client\Plugin::registerStyle('mynewsplugin', 'style');
+    \OCA\News\Plugin\Client\Plugin::registerStyle('mynewsplugin', 'style');
 }
 ```
 
