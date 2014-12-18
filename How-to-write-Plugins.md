@@ -11,7 +11,7 @@ In addition to the basic structure you also want to make sure that the News app 
 	<?php 	
 	namespace OCA\MyNewsPlugin\AppInfo;
 
-	if (\OCP\App::isEnabled('news'))) {
+	if (\OCP\App::isEnabled('news')) {
 
 		// your code here
 
@@ -82,7 +82,7 @@ This will load your styles/scripts after the News app's styles and scripts are l
 ### Article action plugin
 An article action is a button that is displayed above the article. This can be used for instance to add Twitter share buttons for each article. Built in and not overwritable actions include starring or keeping an article as unread.
 
-Custom article action plugins are registered like normal client side plugins but need to add but need to register themselves as article action plugins:
+Custom article action plugins are registered like normal client side plugins but need to register themselves as article action plugins:
 
 **mynewsplugin/js/script.js**
 ```js
