@@ -96,12 +96,11 @@ Custom article action plugins are registered like normal client side plugins but
             var url = 'http://fivefilters.org/kindle-it/send.php' +
                       '?context=download&format=epub&url=' + article.url;
             window.open(url);
-            event.stopPropagation();
+            event.stopPropagation();  // prevent expanding in compact mode
         });
 
         li.append(button);
         actionsElement.append(li);
-        console.log(actionsElement);
     });
 
 })(window, jQuery, News, OC);
