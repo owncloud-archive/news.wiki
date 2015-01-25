@@ -23,6 +23,7 @@ The following attributes are **not sanitized** meaning: including them in your w
       "added": 1367063790,
       "folderId": 4,
       "unreadCount": 9,
+      "ordering": 0, // 0 means no special ordering, 1 means oldest first, 2 newest first, new in 5.0.2
       "link": "http://theoatmeal.com/",
     }, // etc
   ],
@@ -59,6 +60,7 @@ Creates a new feed and returns the feed
       "added": 1367063790,
       "folderId": 4,
       "unreadCount": 9,
+      "ordering": 0, // 0 means no special ordering, 1 means oldest first, 2 newest first, new in 5.0.2
       "link": "http://theoatmeal.com/"
     }
   ],
