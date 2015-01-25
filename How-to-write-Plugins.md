@@ -89,14 +89,15 @@ Custom article action plugins are registered like normal client side plugins but
 (function (window, $, News, OC, undefined) { 
     'use strict';
 
-    News.addArticleAction({
-        id: 'epub',
-        title: 'Export as EPub',
-        onClick: function (event, article) {
-            var url = 'http://fivefilters.org/kindle-it/send.php?context=download' +
-                      '&format=epub&url=' + article.url;
+    News.addArticleAction(function(element, article) {
+        this.id = 'epub';
+        this.title = 'Export as EPub';
+
+        element.click(function (event) {
+            var url = 'http://fivefilters.org/kindle-it/send.php' +
+                      '?context=download&format=epub&url=' + article.url;
             window.open(url);
-        }
+        });
     });
 
 })(window, jQuery, News, OC);
