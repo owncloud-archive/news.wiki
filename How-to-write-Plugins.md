@@ -116,10 +116,9 @@ Custom article action plugins are registered like normal client side plugins but
 }
 ```
 
-The **addArticleAction** method expects an object with the following parameters:
-* **id**: A unique id of the plugin. The created \<li> element for the action will get this class at the end of **article-plugin-**, e.g.: id: 'test' will create a \<li> with the class **article-plugin-test**
-* **title**: A title which is added to the \<li> title attribute and which will show on hover
-* **onClick**: An on click callback. The first parameter is a jQuery event, the second parameter is a readonly article object of the current article. The article object has the following attributes:
+The **addArticleAction** method expects an function with the following parameters:
+* **actionsElement**: The DOM element wrapped in jQuery where your plugin should be appended to
+* **article**: readonly article object of the current article. The article object has the following attributes:
     * **id**: the article id in the News database
     * **url**: the article url it points to
     * **title**: the article title
