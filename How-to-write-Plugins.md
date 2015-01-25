@@ -104,13 +104,13 @@ Custom article action plugins are registered like normal client side plugins but
 
 **mynewsplugin/css/style.css**
 ```css
-#article-plugin-epub button {
+.article-plugin-epub button {
     background-image: url('../img/epub.svg');
 }
 ```
 
 The **addArticleAction** method expects an object with the following parameters:
-* **id**: A unique id of the plugin. The created \<li> element for the action will get this id at the end of **article-plugin-**, e.g.: id: 'test' will create a \<li> with the id **article-plugin-test**
+* **id**: A unique id of the plugin. The created \<li> element for the action will get this class at the end of **article-plugin-**, e.g.: id: 'test' will create a \<li> with the class **article-plugin-test**
 * **title**: A title which is added to the \<li> title attribute and which will show on hover
 * **onClick**: An on click callback. The first parameter is a jQuery event, the second parameter is a readonly article object of the current article. The article object has the following attributes:
     * **id**: the article id in the News database
