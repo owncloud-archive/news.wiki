@@ -130,4 +130,7 @@ The **addArticleAction** method expects an function with the following parameter
     * **feedId**: the feed id it belongs to
     * **unread**: if the article is unread (bool)
     * **starred**: if the article is starred (bool)
-    * **lastModified**: the last modified date 
+    * **lastModified**: the last modified date
+
+### Examples
+- [Mail Share](https://github.com/cosenal/mailsharenewsplugin) -- Client-side plugin to share articles by email.
