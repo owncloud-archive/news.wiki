@@ -22,4 +22,5 @@ This is due to the fact that the installation runs the cron in ajax mode to upda
 
 You should show the following warning and the link should be clickable:
 
-    The News App updater is improperly configured and you will lose updates. See http://hisdomain.com/index.php/apps/news for instructions on how to fix it.
+    The News App updater is improperly configured and you will lose updates. 
+    See http://hisdomain.com/index.php/apps/news for instructions on how to fix it.
