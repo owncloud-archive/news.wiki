@@ -127,4 +127,4 @@ The output is JSON.
 * [Feeds](Feeds-1.2)
 * [Items](Items-1.2)
 * [Cron](Cron-1.2)
-* [Other](Other-1.2)
+* [Version](Version-1.2)
