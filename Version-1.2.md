@@ -7,6 +7,6 @@
 * **Returns**:
 ```js
 {
-  "version": "1.101" // uneven numbers are development versions
+  "version": "5.2.3"
 }
 ```
