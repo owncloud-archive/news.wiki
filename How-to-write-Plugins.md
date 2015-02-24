@@ -91,7 +91,6 @@ Custom article action plugins are registered like normal client side plugins but
 
     News.addArticleAction(function(actionsElement, article) {
         var li = $('<li>')
-            .addClass('util')
             .addClass('article-plugin-epub');
         var button = $('<button>')
             .attr('title', t('newsplugin', 'Export as EPub'));
