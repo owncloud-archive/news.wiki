@@ -23,15 +23,15 @@ A serverside plugin is a plugin that uses the same infrastructure as the news ap
 
 Its very easy to interface with the News app. Because all Classes are registered in the **news/app/application.php** it takes almost no effort to use the same infrastructure.
 
-Since you dont want to extend the app but use its resources, its advised that you dont inherit from the **App** class but rather include it in your own container in **mynewsplugin/appinfo/application.php**:
+Since you dont want to extend the app but use its resources, its advised that you dont inherit from the **Application** class but rather include it in your own container in **mynewsplugin/appinfo/application.php**:
 
 ```php
 
     <?php 
     namespace OCA\MyNewsPlugin\AppInfo;
 
-    use \OCP\AppFramework\App;
-    use \OCA\News\AppInfo\Application as News;
+    use OCP\AppFramework\App;
+    use OCA\News\AppInfo\Application as News;
 
     class Application extends App {
 
@@ -45,23 +45,23 @@ Since you dont want to extend the app but use its resources, its advised that yo
             $container = $this->getContainer();
 
             $container->registerService('NewsContainer', function($c) {
-                return new News();
+                $app = new News();
+                return $app->getContainer();
             });
 
-            $container->registerService('YourController', function($c) {
-                // use the feed service from the news app
-                // you can use all defined classes but its recommended that you 
-                // stick to the mapper and service classes since they are less
-                // likely to change
-                // also dont use controllers from the news app!
-                return new YourController($c->query('NewsContainer')->getContainer()['FeedService']);
+            $container->registerService('OCA\News\Service\FeedService', function($c) {
+                // use the feed service from the news app, you can use all 
+                // defined classes but its recommended that you stick to the 
+                // mapper and service classes since they are less likely to change
+                return $c->query('NewsContainer')->query('OCA\News\Service\FeedService');
             });
         }
 
         
     }
 ```
-Using this method you can basically access all the functionality of the news app in your own app.
+
+Using automatic container assembly you can then use it from your code by simply adding the type to your constructors.
 
 ## Clientside plugin
 A client side plugin is a plugin that ships additional JavaScript and/or CSS. To register JavaScript or CSS for the News app, simply do the following inside your **mynewsplugin/appinfo/app.php**:
