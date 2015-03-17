@@ -54,6 +54,8 @@ class Application extends App {
 
 Using automatic container assembly you can then use it from your code by simply adding the type to your constructors.
 
+An example for a serverside plugin that turns your feeds into a separate RSS feed can be found [on GitHub](https://github.com/Raydiation/feedcentral)
+
 ## Clientside plugin
 A client side plugin is a plugin that ships additional JavaScript and/or CSS. To register JavaScript or CSS for the News app, simply do the following inside your **mynewsplugin/appinfo/app.php**:
 
