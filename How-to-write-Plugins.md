@@ -7,17 +7,14 @@ A plugin is in essence a seperate app. You should first read the [intro](http://
 In addition to the basic structure you also want to make sure that the News app is enabled. To do that open **mynewsplugin/appinfo/app.php** and add the following if:
 
 ```php
+<?php   
+namespace OCA\MyNewsPlugin\AppInfo;
 
-	<?php 	
-	namespace OCA\MyNewsPlugin\AppInfo;
-
-	if (\OCP\App::isEnabled('news')) {
-
-		// your code here
-
-	}
-
+if (\OCP\App::isEnabled('news')) {
+    // your code here
+}
 ```
+
 ## Serverside plugin
 A serverside plugin is a plugin that uses the same infrastructure as the news app for its own purposes. An example would be a plugin that makes the starred entries of a user available via an interface or a bookmark app that that also shows starred articles as bookmarks.
 
@@ -26,39 +23,33 @@ Its very easy to interface with the News app. Because all Classes are registered
 Since you dont want to extend the app but use its resources, its advised that you dont inherit from the **Application** class but rather include it in your own container in **mynewsplugin/appinfo/application.php**:
 
 ```php
+<?php 
+namespace OCA\MyNewsPlugin\AppInfo;
 
-    <?php 
-    namespace OCA\MyNewsPlugin\AppInfo;
+use OCP\AppFramework\App;
+use OCA\News\AppInfo\Application as News;
 
-    use OCP\AppFramework\App;
-    use OCA\News\AppInfo\Application as News;
+class Application extends App {
 
-    class Application extends App {
+    public function __construct (array $urlParams=[]) {
+        parent::__construct('mynewsplugin', $urlParams);
 
+        $container = $this->getContainer();
 
-        /**
-         * Define your dependencies in here
-         */
-        public function __construct (array $urlParams=array()) {
-            parent::__construct('mynewsplugin', $urlParams);
+        $container->registerService('NewsContainer', function($c) {
+            $app = new News();
+            return $app->getContainer();
+        });
 
-            $container = $this->getContainer();
-
-            $container->registerService('NewsContainer', function($c) {
-                $app = new News();
-                return $app->getContainer();
-            });
-
-            $container->registerService('OCA\News\Service\FeedService', function($c) {
-                // use the feed service from the news app, you can use all 
-                // defined classes but its recommended that you stick to the 
-                // mapper and service classes since they are less likely to change
-                return $c->query('NewsContainer')->query('OCA\News\Service\FeedService');
-            });
-        }
-
-        
+        $container->registerService('OCA\News\Service\FeedService', function($c) {
+            // use the feed service from the news app, you can use all 
+            // defined classes but its recommended that you stick to the 
+            // mapper and service classes since they are less likely to change
+            return $c->query('NewsContainer')->query('OCA\News\Service\FeedService');
+        });
     }
+    
+}
 ```
 
 Using automatic container assembly you can then use it from your code by simply adding the type to your constructors.
