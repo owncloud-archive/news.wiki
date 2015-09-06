@@ -25,6 +25,7 @@ The following attributes are **not sanitized** meaning: including them in your w
       "unreadCount": 9,
       "ordering": 0, // 0 means no special ordering, 1 means oldest first, 2 newest first, new in 5.1.0
       "link": "http://theoatmeal.com/",
+      "pinned": true // if a feed should be sorted before other feeds, added in 6.0.3
     }, // etc
   ],
   "starredCount": 2,
@@ -61,7 +62,8 @@ Creates a new feed and returns the feed
       "folderId": 4,
       "unreadCount": 9,
       "ordering": 0, // 0 means no special ordering, 1 means oldest first, 2 newest first, new in 5.1.0
-      "link": "http://theoatmeal.com/"
+      "link": "http://theoatmeal.com/",
+      "pinned": true // if a feed should be sorted before other feeds, added in 6.0.3
     }
   ],
   "newestItemId": 23 // only sent if there are items
