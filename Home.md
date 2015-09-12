@@ -10,7 +10,8 @@
 
 ### News API libraries
 The following libraries can be used to use the News app API easily:
-* **Node.js**: [oc-news-js](https://github.com/icewind1991/oc-news-js)
+* **Node.js**: 
+ * [oc-news-js](https://github.com/icewind1991/oc-news-js)
 
 ### Article enhancers
 This enables you to directly extract the article from the html page. Useful to enhance feeds that only provide a link to the article content by fetching the article content directly from the page
