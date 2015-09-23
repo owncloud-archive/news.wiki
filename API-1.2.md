@@ -40,7 +40,7 @@ where $CREDENTIALS is:
     base64(USER:PASSWORD)
 
 ## How To Sync
-This is a small overview over how you should sync your articles with the ownCloud News app. For more fine-grained details about the API, [jump to the specification overview](https://github.com/owncloud/news/wiki/API-1.2#specification) further down.
+This is a small overview over how you should sync your articles with the ownCloud News app. For more fine-grained details about the API [jump to the specification overview](https://github.com/owncloud/news/wiki/API-1.2#specification) further down.
 
 All routes are given relative to the base API url (e.g.: https://yourowncloud.com/index.php/apps/news/api/v1-2)
 
