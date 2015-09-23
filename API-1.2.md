@@ -55,11 +55,12 @@ The intial sync happens, when a user adds an ownCloud account in your app. In th
 The JSON response structure can be viewed on [their respective specification pages](https://github.com/owncloud/news/wiki/API-1.2#specification).
 
 ### Syncing
-When syncing, you want to push marked read and starred items to the server and receive new and updated items, feeds and folders. To do that, call the following routes:
+When syncing, you want to push read/unread and starred/unstarred items to the server and receive new and updated items, feeds and folders. To do that, call the following routes:
 
 * **Notify the News app of unread articles** (by passing the ids): PUT /items/unread/multiple {"items": [1, 3, 5] }
 * **Notify the News app of read articles** (by passing the ids): PUT /items/read/multiple {"items": [1, 3, 5]}
 * **Notify the News app of starred articles**: PUT /items/starred/multiple {"items": [{"feedId": 3, "guidHash": "adadafasdasd1231"}, ...]}
+* **Notify the News app of unstarred articles**: PUT /items/unstarred/multiple {"items": [{"feedId": 3, "guidHash": "adadafasdasd1231"}, ...]}
 * **Get new folders**: GET /folders
 * **Get new feeds**: GET /feeds
 * **Get new items and modified items (e.g.: marked read and starred items)**: GET /items/updated
