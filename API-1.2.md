@@ -47,8 +47,8 @@ All routes are given relative to the base API url (e.g.: https://yourowncloud.co
 ### Initial Sync
 The intial sync happens, when a user adds an ownCloud account in your app. In that case you should fetch all feeds, folders and unread or starred articles from the News app. Do not fetch all articles, not only because it syncs faster, but also because the user is primarily interested in unread articles. To fetch all unread and starred articles, you must call 4 routes:
 
-* **unread articles**: GET /items?getRead=false
-* **starred articles**: GET /items?type=2
+* **unread articles**: GET /items?getRead=false&type=3&batchSize=-1
+* **starred articles**: GET /items?type=2&getRead=true&batchSize=-1
 * **folders**: GET /folders
 * **feeds**: GET /feeds
 
@@ -63,7 +63,7 @@ When syncing, you want to push read/unread and starred/unstarred items to the se
 * **Notify the News app of unstarred articles**: PUT /items/unstarred/multiple {"items": [{"feedId": 3, "guidHash": "adadafasdasd1231"}, ...]}
 * **Get new folders**: GET /folders
 * **Get new feeds**: GET /feeds
-* **Get new items and modified items (e.g.: marked read and starred items)**: GET /items/updated
+* **Get new items and modified items (e.g.: marked read and starred items)**: GET /items/updated?lastModified=12123123123&type=3
 
 
 ## Accessing API from a web application
