@@ -39,7 +39,33 @@ where $CREDENTIALS is:
 
     base64(USER:PASSWORD)
 
-### Accessing API from a web application
+## How To Sync
+This is a small overview over how you should sync your articles with the ownCloud News app. For more fine-grained details about the API, [jump to the specification overview](https://github.com/owncloud/news/wiki/API-1.2#specification) further down.
+
+All routes are given relative to the base API url (e.g.: https://yourowncloud.com/index.php/apps/news/api/v1-2)
+
+### Initial Sync
+The intial sync happens, when a user adds an ownCloud account in your app. In that case you should fetch all feeds, folders and unread or starred articles from the News app, not only because it syncs quicklier than fetching all articles but also because the user is interested primarily in unread articles. To fetch all unread and starred articles, you must call 4 routes:
+
+* **unread articles**: GET /items?getRead=false
+* **starred articles**: GET /items?type=2
+* **folders**: GET /folders
+* **feeds**: GET /feeds
+
+The JSON response structure can be viewed on [their respective specification pages](https://github.com/owncloud/news/wiki/API-1.2#specification).
+
+### Syncing
+When syncing, you want to push marked read and starred items to the server and receive new and updated items, feeds and folders. To do that, call the following routes:
+
+* **Notify the News app of unread articles** (by passing the ids): PUT /items/unread/multiple {"items": [1, 3, 5] }
+* **Notify the News app of read articles** (by passing the ids): PUT /items/read/multiple {"items": [1, 3, 5]}
+* **Notify the News app of starred articles**: PUT /items/starred/multiple {"items": [{"feedId": 3, "guidHash": "adadafasdasd1231"}, ...]}
+* **Get new folders**: GET /folders
+* **Get new feeds**: GET /feeds
+* **Get new items and modified items (e.g.: marked read and starred items)**: GET /items/updated
+
+
+## Accessing API from a web application
 
 **News 1.401** implements CORS which allows web applications to access the API. **To access the API in a webapp you need to send the correct authorization header instead of simply putting auth data into the URL!**. An example request in jQuery would look like this:
 
