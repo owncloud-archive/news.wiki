@@ -52,7 +52,7 @@ The intial sync happens, when a user adds an ownCloud account in your app. In th
 * **folders**: GET /folders
 * **feeds**: GET /feeds
 
-The JSON response structure can be viewed on [their respective specification pages](https://github.com/owncloud/news/wiki/API-1.2#specification).
+The JSON response structures can be viewed on [their respective specification pages](https://github.com/owncloud/news/wiki/API-1.2#specification).
 
 ### Syncing
 When syncing, you want to push read/unread and starred/unstarred items to the server and receive new and updated items, feeds and folders. To do that, call the following routes:
