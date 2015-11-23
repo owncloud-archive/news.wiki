@@ -24,6 +24,12 @@ OC.Notification.showHtml(text);
 
 The Bookmarks app does not expose an API for this yet but there is an open issue:https://github.com/owncloud/bookmarks/issues/215
 
+## Implementation Hints
+The URL to the bookmarks app can be generated like this:
+```js
+OC.generateUrl('/apps/bookmarks');
+```
+
 ## Related Issues
 * https://github.com/owncloud/news/issues/892
 * https://github.com/owncloud/bookmarks/issues/215
