@@ -6,6 +6,7 @@
 The News app provides a plugin interface for developers, see [How to write plugins](wiki/How-to-write-Plugins)
 
 ### Existing Plugins
+* [Share an article via Mail](https://github.com/cosenal/mailsharenewsplugin) by **Alessandro Cosentino**
 
 ### Requested And Needs Contributors
 * [Bookmark an article](wiki/bookmarks-plugin)
