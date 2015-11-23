@@ -1,6 +1,6 @@
 This should be implemented using a clientside plugin, see https://github.com/owncloud/news/wiki/How-to-write-Plugins#clientside-plugin
 
-After clicking a button it should send a request to the bookmarks app looking like this:
+After clicking a bookmarks icon button (first idea: simply copy the bookmarks app's icon) it should send a request to the bookmarks app looking like this:
 
 **POST /apps/bookmarks/bookmarks**
 ```js
@@ -11,11 +11,10 @@ After clicking a button it should send a request to the bookmarks app looking li
 ```
 
 The following cases for the response exist:
-* Success (200-299)
-* Error (400-599)
+* Success (HTTP 200-299)
+* Error (HTTP 400-599)
 
-A successful request should probably show a notification using the notification API.
-
+A successful request should probably show a notification using the notification API (I'm not sure about this yet).
 
 Error messages should be shown using the ownCloud notification API:
 ```js
