@@ -5,7 +5,7 @@
 ## Plugin Ideas
 * Bookmark an article:
  * Clientside plugin
- * [Bookmarks issue](https://github.com/owncloud/bookmarks/issues/215)
+ * [Bookmarks API](https://github.com/owncloud/bookmarks/issues/215)
 
 ## Developer Documentation
 * [How to provide an explore service](wiki/How-to-write-an-explore-service) The URL can be changed in the admin page to use a custom service to show feed recommendations
