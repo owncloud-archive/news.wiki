@@ -15,6 +15,17 @@ if (\OCP\App::isEnabled('news')) {
 }
 ```
 
+If your plugin integrates with another ownCloud app, make sure to also require it be installed. If you depend on the bookmarks app for instance use:
+
+```php
+<?php   
+namespace OCA\MyNewsPlugin\AppInfo;
+
+if (\OCP\App::isEnabled('news') && \OCP\App::isEnabled('bookmarks')) {
+    // your code here
+}
+```
+
 ## Serverside plugin
 A serverside plugin is a plugin that uses the same infrastructure as the news app for its own purposes. An example would be a plugin that makes the starred entries of a user available via an interface or a bookmark app that that also shows starred articles as bookmarks.
 
