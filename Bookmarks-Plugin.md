@@ -26,3 +26,4 @@ The Bookmarks app does not expose an API for this yet but there is an open issue
 
 ## Related Issues
 * https://github.com/owncloud/news/issues/892
+* https://github.com/owncloud/bookmarks/issues/215
