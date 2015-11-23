@@ -2,11 +2,12 @@
 * [Available Clients](https://github.com/owncloud/core/wiki/Apps)
 * [Custom updater](wiki/Custom-Updater)
 
-## Plugins
+## Plugins 
+The News app provides a plugin interface for developers, see [How to write plugins](wiki/How-to-write-Plugins)
 
-### Existing
+### Existing Plugins
 
-### Needs Contributors
+### Requested And Needs Contributors
 * [Bookmark an article](wiki/bookmarks-plugin)
 
 
