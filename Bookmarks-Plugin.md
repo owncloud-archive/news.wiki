@@ -10,11 +10,14 @@ After clicking a button it should send a request to the bookmarks app looking li
 }
 ```
 
-And animate the button for the following cases:
+The following cases for the response exist:
 * Success (200-299)
 * Error (400-599)
 
-Error messages should be sent using the ownCloud notification API:
+A successful request should probably show a notification using the notification API.
+
+
+Error messages should be shown using the ownCloud notification API:
 ```js
 var text = $('<p>').text('error message goes here').html();
 OC.Notification.showHtml(text);
