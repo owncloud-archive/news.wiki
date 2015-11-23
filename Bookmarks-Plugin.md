@@ -23,3 +23,6 @@ OC.Notification.showHtml(text);
 ```
 
 The Bookmarks app does not expose an API for this yet but there is an open issue:https://github.com/owncloud/bookmarks/issues/215
+
+## Related Issues
+* https://github.com/owncloud/news/issues/892
