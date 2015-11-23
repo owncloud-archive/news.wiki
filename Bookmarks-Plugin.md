@@ -19,7 +19,7 @@ A successful request should probably show a notification using the notification 
 Error messages should be shown using the ownCloud notification API:
 ```js
 var text = $('<p>').text('error message goes here').html();
-OC.Notification.showHtml(text);
+OC.Notification.showTemporary(text);
 ```
 
 The Bookmarks app does not expose an API for this yet but there is an open issue:https://github.com/owncloud/bookmarks/issues/215
