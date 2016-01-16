@@ -24,7 +24,55 @@ $app->query(ActivityRecorder::class)->recordActivity();
 The code for checking the URL and user lives in the **ActivityRecorder** class inside **newsinactiveusers/activity/activityrecorder.php** and might look something like this (keep in mind that you need to define your database tables in **newsinactiveusers/appinfo/database.xml**!):
 
 ```php
+<?php
+namespace OCA\NewsInactiveUsers\Activity;
 
+use OCP\IDBConnection;
+use OCP\IRequest;
+use OCP\Mail\IMailer;
+
+class ActivityRecorder {
+
+	private $connection;
+	private $userId;
+	private $request;
+	private $mailer;
+
+	public function __construct(IDBConnection $connection, IRequest $request, 
+								IMailer $mailer, $userId) {
+		$this->connection = $connection;
+		$this->userId = $userId;
+		$this->request = $request;
+		$this->mailer = $mailer;
+	}
+
+	public function recordActivity() {
+		if (isset($this->request->server['REQUEST_URI']) && $this->userId != null) {
+			$url = $this->request->server['REQUEST_URI'];
+			if (preg_match('%index.php/apps/news(/.*)?%', $url)) {
+				// this is basically PDO
+				$sql = 'YOUR JOB';  // sql to insert or update the database records
+				$params = [];  // your parameters
+				$query = $this->connection->prepare($sql);
+				$query->execute($params);
+				
+				// etc, etc
+			}
+		}
+	}
+	
+	public function checkInactiveUsers() {
+		// check for inactivity using the database connection
+		
+		// if we want to send a message to the user, use the mailer class
+		$msg = $this->mailer->createMessage();
+		$msg->setTo('user@mail.com');
+		$msg->setSubject('Inactivity subject');
+		$msg->setPlainBody('Inactivity message');
+		$this->mailer->send($msg);
+	}
+
+}
 ```
 
 Next you will want to add a cronjob that takes care of deleting users. The job itself is registered in the **newsinactiveusers/appinfo/app.php** file like this:
