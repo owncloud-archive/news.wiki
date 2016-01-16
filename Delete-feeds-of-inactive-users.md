@@ -106,3 +106,7 @@ class Cron {
 
 }
 ```
+
+# Related Issues
+* https://github.com/owncloud/news/issues/708
+* https://github.com/owncloud/news/issues/908
