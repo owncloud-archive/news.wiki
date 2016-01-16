@@ -50,10 +50,11 @@ The cronjob class itself is in **newsinactiveusers/cron/cron.php**, basically ju
 use OCP\AppFramework\App;
 
 class Cron {
+
 	public static function run() {
 		$app = new App('newsinactiveusers');
 		$app->query(ActivityRecorder::class)->checkInactiveUsers();
 	}
-	
+
 }
 ```
