@@ -9,8 +9,9 @@ The News app provides a plugin interface for developers, see [How to write plugi
 * [Share an article via Mail](https://github.com/cosenal/mailsharenewsplugin) by [Alessandro Cosentino](https://github.com/cosenal/)
 
 ### Requested And Needs Contributors
-* [Bookmark an article](wiki/bookmarks-plugin)
-
+Hints and descriptions how on how to implement it are included. If you need further help, feel free to ask!
+* [Bookmark an article](wiki/bookmarks-plugin): Create a button that allows you to bookmark articles in the bookmarks app
+* [Delete content of inactive users](wiki/delete-feeds-of-inactive-users): On bigger hosted installations it might be useful to clean up the database by removing content of inactive users
 
 ## Developer Documentation
 * [How to provide an explore service](wiki/How-to-write-an-explore-service) The URL can be changed in the admin page to use a custom service to show feed recommendations
