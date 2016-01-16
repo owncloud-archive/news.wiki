@@ -43,9 +43,7 @@ $app->query(ActivityRecorder::class)->recordActivity();
 Backgroundjob::addRegularTask(Cron::class, 'run');
 ```
 
-```
-
-The cronjob class itself is in **newsinactiveusers/cron/cron.php** and looks like this:
+The cronjob class itself is in **newsinactiveusers/cron/cron.php**, basically just calls another method on the **ActivityRecorder** class (**checkInactiveUsers) and looks like this:
 
 ```php
 <?php
