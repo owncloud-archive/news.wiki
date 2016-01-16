@@ -14,7 +14,8 @@ Each time ownCloud is accessed, you need to match the URL and the logged in user
 <?php
 // in this example, the app is called NewsInactiveUsers and is in a folder newsinactiveusers
 use OCP\AppFramework\App;
-use OCA\NewsInactiveUsers\Activity\ActivityRecorder;  // this class will contain the logic
+// this class will contain the logic
+use OCA\NewsInactiveUsers\Activity\ActivityRecorder;
 
 $app = new App('newsinactiveusers');
 $app->query(ActivityRecorder::class)->recordActivity();
@@ -29,11 +30,11 @@ The code for checking the URL and user lives in the **ActivityRecorder** class i
 Next you will want to add a cronjob that takes care of deleting users. The job itself is registered in the **newsinactiveusers/appinfo/app.php** file like this:
 
 ```php
-```php
 <?php
 // in this example, the app is called NewsInactiveUsers and is in a folder newsinactiveusers
 use OCP\AppFramework\App;
-use OCA\NewsInactiveUsers\Activity\ActivityRecorder;  // this class will contain the logic
+// this class will contain the logic
+use OCA\NewsInactiveUsers\Activity\ActivityRecorder;
 use OCP\BackgroundJob;
 use OCA\NewsInactiveUsers\Cron\Cron;
 
