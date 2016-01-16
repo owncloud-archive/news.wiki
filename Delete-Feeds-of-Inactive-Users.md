@@ -13,6 +13,7 @@ Each time ownCloud is accessed, you need to match the URL and the logged in user
 ```php
 <?php
 // in this example, the app is called NewsInactiveUsers and is in a folder newsinactiveusers
+namespace OCA\NewsInactiveUsers;
 use OCP\AppFramework\App;
 // this class will contain the logic
 use OCA\NewsInactiveUsers\Activity\ActivityRecorder;
@@ -95,6 +96,8 @@ The cronjob class itself is in **newsinactiveusers/cron/cron.php**, basically ju
 
 ```php
 <?php
+namespace OCA\NewsInactiveUsers\Cron;
+
 use OCP\AppFramework\App;
 
 class Cron {
