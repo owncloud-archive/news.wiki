@@ -7,11 +7,12 @@ If a user did not open the News app or call the API after an admin configurable 
 If the user ignores the mail and does not access the app nor API again, all folders, feeds band items belonging to the user are deleted
 
 # Implementation Hints
-Each time ownCloud is accessed, you need to match the URL and the logged in user and bump the last accessed time in the database. You need to do this inside the **newsinactiveusers/appinfo/app.php**:
-
 First generate a new app with ocdev (check the ownCloud tutorial) like this:
 
     ocdev startapp NewsInactiveUsers
+
+Each time ownCloud is accessed, you need to match the URL and the logged in user and bump the last accessed time in the database. You need to do this inside the **newsinactiveusers/appinfo/app.php**:
+
 
 ```php
 <?php
