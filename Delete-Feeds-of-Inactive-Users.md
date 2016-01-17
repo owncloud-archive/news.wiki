@@ -7,8 +7,11 @@ If a user did not open the News app or call the API after an admin configurable 
 If the user ignores the mail and does not access the app nor API again, all folders, feeds band items belonging to the user are deleted
 
 # Implementation Hints
-
 Each time ownCloud is accessed, you need to match the URL and the logged in user and bump the last accessed time in the database. You need to do this inside the **newsinactiveusers/appinfo/app.php**:
+
+First generate a new app with ocdev (check the ownCloud tutorial) like this:
+
+    ocdev startapp NewsInactiveUsers
 
 ```php
 <?php
@@ -22,7 +25,58 @@ $app = new App('newsinactiveusers');
 $app->query(ActivityRecorder::class)->recordActivity();
 ```
 
-The code for checking the URL and user lives in the **ActivityRecorder** class inside **newsinactiveusers/activity/activityrecorder.php** and might look something like this (keep in mind that you need to define your database tables in **newsinactiveusers/appinfo/database.xml**!):
+Next create the database layout by putting this into **newsinactiveusers/database.xml**:
+```xml
+<database>
+    <name>*dbname*</name>
+    <create>true</create>
+    <overwrite>false</overwrite>
+    <charset>utf8</charset>
+    <table>
+        <name>*dbprefix*inactiveusers</name>
+        <declaration>
+            <field>
+                <name>id</name>
+                <type>integer</type>
+                <notnull>true</notnull>
+                <autoincrement>true</autoincrement>
+                <unsigned>true</unsigned>
+                <primary>true</primary>
+                <length>8</length>
+            </field>
+            <field>
+                <!-- unix date time timestamp -->
+                <name>last_used</name> 
+                <type>integer</type>
+                <length>8</length>
+                <notnull>false</notnull>
+            </field>
+            <field>
+                <!-- optional, you can make the app more generic by recording all app ids -->
+                <name>app_id</name>  
+                <type>text</type>
+                <length>100</length>
+                <notnull>true</notnull>
+            </field>
+            <field>
+                <name>user_id</name>
+                <type>text</type>
+                <default></default>
+                <notnull>true</notnull>
+                <length>64</length>
+            </field>
+            <index>
+                <name>inactiveusers_userid_index</name>
+                <field>
+                    <name>user_id</name>
+                </field>
+            </index>
+        </declaration>
+    </table>
+</database>
+```
+
+The code for checking the URL and user lives in the **ActivityRecorder** class inside **newsinactiveusers/activity/activityrecorder.php** and might look something like this:
 
 ```php
 <?php
