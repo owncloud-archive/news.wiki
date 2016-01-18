@@ -105,7 +105,7 @@ class ActivityRecorder {
 	public function recordActivity() {
 		if (isset($this->request->server['REQUEST_URI']) && $this->userId != null) {
 			$url = $this->request->server['REQUEST_URI'];
-			if (preg_match('%index.php/apps/news/(items|api/.*/items/)(.*)?%', $url)) {
+			if (preg_match('%index.php/apps/news/(items|api/.*/items)(/.*)?%', $url)) {
 				// this is basically PDO
 				$sql = 'YOUR JOB';  // sql to insert or update the database records
 				$params = [];  // your parameters
