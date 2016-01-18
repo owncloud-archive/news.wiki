@@ -72,6 +72,21 @@ Next create the database layout by putting this into **newsinactiveusers/databas
                     <name>user_id</name>
                 </field>
             </index>
+            <index>
+                <name>inactiveusers_userid_last_used_index</name>
+                <field>
+                    <name>user_id</name>
+                </field>
+                <field>
+                    <name>last_used</name>
+                </field>
+            </index>
+            <index>
+                <name>inactiveusers_last_used_index</name>
+                <field>
+                    <name>last_used</name>
+                </field>
+            </index>
         </declaration>
     </table>
 </database>
