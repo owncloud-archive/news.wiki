@@ -53,13 +53,6 @@ Next create the database layout by putting this into **newsinactiveusers/databas
                 <notnull>false</notnull>
             </field>
             <field>
-                <!-- optional, you can make the app more generic by recording all app ids -->
-                <name>app_id</name>  
-                <type>text</type>
-                <length>100</length>
-                <notnull>true</notnull>
-            </field>
-            <field>
                 <name>user_id</name>
                 <type>text</type>
                 <default></default>
