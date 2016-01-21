@@ -22,8 +22,8 @@ The file has the following format:
 
 To ease the pain of constructing the JSON object, you can use a small script to automatically create it:
 
-    php -f bin/tools/generate_explore https://path.com/to/feed.rss
+    php -f bin/tools/generate_explore.php https://path.com/to/feed.rss
 
 By passing a second parameter you can set the vote count which determines the sorting on the explore page:
 
-    php -f bin/tools/generate_explore https://path.com/to/feed.rss 1000
+    php -f bin/tools/generate_explore.php https://path.com/to/feed.rss 1000
