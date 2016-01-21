@@ -1,4 +1,4 @@
-The feeds are stored in a JSON file in the **explore/** folder and are localized based on their filename, meaning: sites.en.json will only be shown for English localized ownCloud installations, sites.de.json only for German installations. If no other localization exists, the sites.en.json will be taken.
+The feeds are stored in a JSON file in the [explore](https://github.com/owncloud/news/tree/master/explore) folder and are localized based on their filename, meaning: sites.en.json will only be shown for English localized ownCloud installations, sites.de.json only for German installations. If no other localization exists, the sites.en.json will be taken.
 
 You can [also provide your own explore service](https://github.com/owncloud/news/wiki/How-to-write-an-explore-service)
 
