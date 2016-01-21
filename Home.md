@@ -2,6 +2,10 @@
 * [Available Clients](https://github.com/owncloud/core/wiki/Apps)
 * [Custom updater](wiki/Custom-Updater)
 
+## Explore feeds section
+
+Feel free to add additional cool feeds to our [explore section](wiki/Explore-Feed-Section)
+
 ## Plugins 
 The News app provides a plugin interface for developers, see [How to write plugins](wiki/How-to-write-Plugins)
 
