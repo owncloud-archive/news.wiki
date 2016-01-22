@@ -3,7 +3,7 @@
 * [Custom updater](wiki/Custom-Updater)
 
 ## Explore feeds section
-The News app uses a JSON format to display the feeds in the explore feed section which can be changed to point to a different URL:
+The News app uses a JSON format to display the feeds in the explore feed section:
 * [Add feeds to the default News explore page](wiki/Explore-Feed-Section)
 * [How to provide an explore service](wiki/How-to-write-an-explore-service) The URL can be changed in the admin page to use a custom service to show feed recommendations
 
