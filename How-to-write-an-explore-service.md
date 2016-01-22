@@ -1,19 +1,14 @@
-This API requires version **4.2.0+**
+This API requires version **7.0.2**
 
 If you are using the News app in your company/community it might be interesting to offer your users a bunch of easily to discover default feeds. You could also create a website where people can add and upvote news feeds like bigger cloud feed readers like Feedly do it or even convert their APIs into a service for the News app  (if someone wants to provide one for the News app, feel free to contact us by creating an issue in the bug tracker).
 
-Therefore you can change the URL in the config/admin interface to point to a different URL and implement your own service by implementing the following RESTful routes:
+The URL should be a path to a directory which contains a JSON file in the format of **sites.LANG_CODE.json** where LANG_CODE is a two character language code (e.g. **en** or **de**).
 
-* **Format**: JSON
-* **Method**: GET
-* **Parameters**: 
- * **lang**: The language code (e.g. de-DE or en) for the current user. If none is given you should default to en. This makes it possible to ship feeds to users by language.
+For example entering the URL **https://domain.com/directory** as explore URL will produce the following request for German users:
 
-example request:
+    GET https://domain.com/directory/sites.de.json
 
-    GET http://myurl/exploreservice.php?lang=en
-
-The following data structure needs to be returned:
+The JSON file itself looks like this:
 ```js
 {
  "Tech": [  // category
