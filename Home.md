@@ -14,10 +14,10 @@ The News app uses a JSON format to display the feeds in the explore feed section
 ## Plugins 
 The News app provides a plugin interface for developers, see [How to write plugins](wiki/How-to-write-Plugins)
 
-### Existing Plugins
+Existing plugins include:
 * [Share an article via Mail](https://github.com/cosenal/mailsharenewsplugin) by [Alessandro Cosentino](https://github.com/cosenal/)
 
-### Requested And Needs Contributors
+Requested plugins include:
 Hints and descriptions how on how to implement it are included. If you need further help, feel free to ask!
 * [Bookmark an article](wiki/bookmarks-plugin): Create a button that allows you to bookmark articles in the bookmarks app
 * [Delete content of inactive users](wiki/delete-feeds-of-inactive-users): On bigger hosted installations it might be useful to clean up the database by removing content of inactive users
