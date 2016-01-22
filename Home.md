@@ -6,6 +6,8 @@
 
 Feel free to add additional cool feeds to our [explore section](wiki/Explore-Feed-Section)
 
+* [How to provide an explore service](wiki/How-to-write-an-explore-service) The URL can be changed in the admin page to use a custom service to show feed recommendations
+
 ## Plugins 
 The News app provides a plugin interface for developers, see [How to write plugins](wiki/How-to-write-Plugins)
 
@@ -18,7 +20,6 @@ Hints and descriptions how on how to implement it are included. If you need furt
 * [Delete content of inactive users](wiki/delete-feeds-of-inactive-users): On bigger hosted installations it might be useful to clean up the database by removing content of inactive users
 
 ## Developer Documentation
-* [How to provide an explore service](wiki/How-to-write-an-explore-service) The URL can be changed in the admin page to use a custom service to show feed recommendations
 * [How to write plugins](wiki/How-to-write-Plugins)
 * [News app v1.2 API documentation](wiki/API-1.2)
 * [News app v2.0 API documentation](wiki/API-2.0) (draft phase)
