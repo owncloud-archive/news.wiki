@@ -26,7 +26,6 @@ Hints and descriptions how on how to implement it are included. If you need furt
 * [News app v1.2 API documentation](wiki/API-1.2)
 * [News app v2.0 API documentation](wiki/API-2.0) (draft phase)
 
-### News API libraries
 The following libraries can be used to use the News app API easily:
 * **Node.js**: 
  * [oc-news-js](https://github.com/icewind1991/oc-news-js)
