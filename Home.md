@@ -18,10 +18,11 @@ Hints and descriptions how on how to implement it are included. If you need furt
 * [Bookmark an article](wiki/bookmarks-plugin): Create a button that allows you to bookmark articles in the bookmarks app
 * [Delete content of inactive users](wiki/delete-feeds-of-inactive-users): On bigger hosted installations it might be useful to clean up the database by removing content of inactive users
 
-## Developer Documentation
-* [How to write plugins](wiki/How-to-write-Plugins)
+## News API Documentation
 * [News app v1.2 API documentation](wiki/API-1.2)
 * [News app v2.0 API documentation](wiki/API-2.0) (draft phase)
+
+## Distributing the app
 * [Building the package](wiki/build)
 
 ### News API libraries
