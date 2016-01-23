@@ -1,4 +1,4 @@
-The feeds are stored in a JSON file in the [explore](https://github.com/owncloud/news/tree/master/explore) folder and are localized based on their filename, meaning: sites.en.json will only be shown for English localized ownCloud installations, sites.de.json only for German installations. If no other localization exists, the sites.en.json will be taken.
+The feeds are stored in a JSON file in the [explore](https://github.com/owncloud/news/tree/master/explore/feeds) folder and are localized based on their filename, meaning: sites.en.json will only be shown for English localized ownCloud installations, sites.de.json only for German installations. If no other localization exists, the feeds.en.json will be taken.
 
 You can [also provide your own explore service](https://github.com/owncloud/news/wiki/How-to-write-an-explore-service)
 
@@ -27,3 +27,5 @@ To ease the pain of constructing the JSON object, you can use a small script to 
 By passing a second parameter you can set the vote count which determines the sorting on the explore page:
 
     php -f bin/tools/generate_explore.php https://path.com/to/feed.rss 1000
+
+You can paste the output directly into the appropriate json file but you may need to add additional categories and commas
