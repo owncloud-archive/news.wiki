@@ -2,11 +2,11 @@ This API requires version **7.1.0**
 
 If you are using the News app in your company/community it might be interesting to offer your users a bunch of easily to discover default feeds. You could also create a website where people can add and upvote news feeds like bigger cloud feed readers like Feedly do it or even convert their APIs into a service for the News app  (if someone wants to provide one for the News app, feel free to contact us by creating an issue in the bug tracker).
 
-The URL should be a path to a directory which contains a JSON file in the format of **sites.LANG_CODE.json** where LANG_CODE is a two character language code (e.g. **en** or **de**).
+The URL should be a path to a directory which contains a JSON file in the format of **feeds.LANG_CODE.json** where LANG_CODE is a two character language code (e.g. **en** or **de**).
 
 For example entering the URL **https://domain.com/directory** as explore URL will produce the following request for German users:
 
-    GET https://domain.com/directory/sites.de.json
+    GET https://domain.com/directory/feeds.de.json
 
 The JSON file itself looks like this:
 ```js
