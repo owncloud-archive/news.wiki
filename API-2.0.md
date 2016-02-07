@@ -12,7 +12,6 @@ The API level will **change** if the following occurs:
 
 The API level will **not change** if:
 
-* The app version is changed (e.g. 4.0.1.2 instead of 4.0 or 4.001)
 * A new attribute is added (e.g. each item gets a new field "something": 1)
 * The order of the JSON attributes is changed on any level (e.g. "id":3 is not the first field anymore, but the last)
 
