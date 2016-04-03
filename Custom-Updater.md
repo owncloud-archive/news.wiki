@@ -1,1 +1,0 @@
-The custom updater resided in the [bin/updater/](https://github.com/owncloud/news/tree/master/bin/updater) directory bundled together with the [README.rst which includes the installation instructions](https://github.com/owncloud/news/blob/master/bin/updater/README.rst)
