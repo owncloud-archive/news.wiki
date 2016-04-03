@@ -1,4 +1,4 @@
-To enable people to write their own update scripts, API routes have been created.
+To enable people to write their own update scripts instead of relying on the sequential built in web and system cron, API routes and console commands have been created.
 
 ## Get feed ids and usernames for all feeds
 
