@@ -153,7 +153,7 @@ The output is JSON.
 * [Folders](Folders-1.2)
 * [Feeds](Feeds-1.2)
 * [Items](Items-1.2)
-* [Cron](Cron-1.2)
+* [Updater](Updater-1.2)
 * [Version](Version-1.2)
 * [Status](Status-1.2)
 * [User](User-1.2)
