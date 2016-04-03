@@ -3,8 +3,8 @@ Many clients support the News API:
 * [Available Clients](https://github.com/owncloud/core/wiki/Apps)
 
 ## Updater
-The News app provides a Python script in addition to using the cron which updates feeds faster:
-* [Custom updater](wiki/Custom-Updater)
+The News app provides an [API for parallel feed updates](https://github.com/owncloud/news/wiki/Updater-1.2) which is very similar to system and web cron. The following implementations exist:
+* [ownCloud News Updater in Python](https://github.com/owncloud/news-updater)
 
 ## Explore feeds section
 The News app uses a JSON format to display the feeds in the explore feed section:
