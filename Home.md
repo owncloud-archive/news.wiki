@@ -1,7 +1,9 @@
-## Clients
-Many clients support the News API:
+# User Documentation
+## Sync Clients
+There are numerous sync clients available which interface with the News app's API:
 * [Available Clients](https://github.com/owncloud/core/wiki/Apps)
 
+# Admin Documentation
 ## Updater
 The News app provides an [API for parallel feed updates](https://github.com/owncloud/news/wiki/Updater-1.2) which is very similar to system and web cron. The following implementations exist:
 * [ownCloud News Updater in Python](https://github.com/owncloud/news-updater)
@@ -10,6 +12,8 @@ The News app provides an [API for parallel feed updates](https://github.com/ownc
 The News app uses a JSON format to display the feeds in the explore feed section:
 * [Add feeds to the default News explore page](wiki/Explore-Feed-Section)
 * [How to provide an explore service](wiki/How-to-write-an-explore-service) The URL can be changed in the admin page to use a custom service to show feed recommendations
+
+# Developer Documentation
 
 ## Plugins 
 The News app provides a plugin interface for developers, see [How to write plugins](wiki/How-to-write-Plugins)
