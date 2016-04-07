@@ -3,6 +3,11 @@
 There are numerous sync clients available which interface with the News app's API:
 * [Available Clients](https://github.com/owncloud/core/wiki/Apps)
 
+## Subscription URL
+By appending **?subscribe_to=SOME_URL** to your News app URL, you can launch the News app with a prefilled URL, e.g.: 
+
+    https://yourdomain.com/owncloud/index.php/apps/news?subscribe_to=https://github.com/owncloud/news/releases
+
 # Admin Documentation
 ## Updater
 The News app provides an [API for parallel feed updates](https://github.com/owncloud/news/wiki/Updater-1.2) which is very similar to system and web cron. The following implementations exist:
