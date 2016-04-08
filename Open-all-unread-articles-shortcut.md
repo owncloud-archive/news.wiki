@@ -1,6 +1,6 @@
 Since an app that opens a lot of tabs will be very slow and maybe even crash your browser, this kind of keyboard shortcut is not a good idea to include in the main app. For a few power users that know how to deal with the issues however this may be a nice addition.
 
-# Implementation Hints
+## Implementation Hints
 This app follows the typical structure of a very simple [Client Side Plugin](https://github.com/owncloud/news/wiki/How-to-write-Plugins#clientside-plugin). 
 
 For a very simple working solution, follow the following steps:
