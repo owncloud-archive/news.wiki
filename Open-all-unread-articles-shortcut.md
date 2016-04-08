@@ -9,14 +9,14 @@ Create a directory in **owncloud/apps** called **newsopenallshortcut**. Inside t
 * **appinfo/**
 * **js/**
 
-Now create the following two text files:
-* **newsopenallshortcut/appinfo/app.php**
-* **newsopenallshortcut/appinfo/info.xml**:
-* **newsopenallshortcut/js/script.js**:
+Now create the following two text files inside the **newsopenallshortcut** folder:
+* **appinfo/app.php**
+* **appinfo/info.xml**:
+* **js/script.js**:
 
 with the following contents:
 
-**newsopenallshortcut/appinfo/app.php**:
+**appinfo/app.php**:
 ```php
 <?php
 
@@ -25,7 +25,7 @@ if (class_exists('OCA\News\Plugin\Client\Plugin')) {
 }
 ```
 
-**newsopenallshortcut/appinfo/info.xml**:
+**appinfo/info.xml**:
 ```xml
 <?xml version="1.0"?>
 <info>
@@ -42,7 +42,7 @@ if (class_exists('OCA\News\Plugin\Client\Plugin')) {
 </info>
 ```
 
-**newsopenallshortcut/js/script.js**:
+**js/script.js**:
 ```js
 $(document).ready(function () {
     var openAllUnread = function (number) {
