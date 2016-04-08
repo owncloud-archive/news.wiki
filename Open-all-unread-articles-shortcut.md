@@ -82,3 +82,6 @@ Change the number in **openAllUnread(5);** to how many articles you want to open
 for 20 articles.
 
 Finally enable the app in your apps menu. The name is the same as the \<name> Element in the **appinfo/info.xml**, in this case: **News Plugin: Open All Unread Articles In a New Tab**
+
+## Related Issue
+* https://github.com/owncloud/news/issues/850
