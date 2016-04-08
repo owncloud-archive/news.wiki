@@ -83,5 +83,5 @@ for 20 articles.
 
 Finally enable the app in your apps menu. The name is the same as the \<name> Element in the **appinfo/info.xml**, in this case: **News Plugin: Open All Unread Articles In a New Tab**
 
-## Related Issue
+## Related Issues
 * https://github.com/owncloud/news/issues/850
