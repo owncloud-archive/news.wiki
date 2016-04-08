@@ -9,7 +9,7 @@ Create a directory in **owncloud/apps** called **newsopenallshortcut**. Inside t
 * **appinfo/**
 * **js/**
 
-Now create the following two text files inside the **newsopenallshortcut** folder:
+Now create the following three text files inside the **newsopenallshortcut** folder:
 * **appinfo/app.php**
 * **appinfo/info.xml**:
 * **js/script.js**:
