@@ -30,6 +30,7 @@ Requested plugins include:
 Hints and descriptions how on how to implement it are included. If you need further help, feel free to ask!
 * [Bookmark an article](wiki/bookmarks-plugin): Create a button that allows you to bookmark articles in the bookmarks app
 * [Delete content of inactive users](wiki/delete-feeds-of-inactive-users): On bigger hosted installations it might be useful to clean up the database by removing content of inactive users
+* [Open all unread articles shortcut](wiki/open-all-unread-articles-shortcut): This might be interesting for feeds that contain images and you just want to open all of them. 
 
 ## News API Documentation
 * [News app v1.2 API documentation](wiki/API-1.2)
