@@ -41,7 +41,8 @@ The following attributes are **not sanitized** meaning: including them in your w
       "feedId": 67,
       "unread": true,
       "starred": false,
-      "lastModified": 1367273003
+      "lastModified": 1367273003,
+      "fingerprint": "aeaae2123"  // hash over title, enclosures, body and url. Same fingerprint means same item and it's advised to locally mark the other one read as well and filter out duplicates in folder and all articles view
     }, // etc
   ]
 }
