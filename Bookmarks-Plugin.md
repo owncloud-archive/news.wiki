@@ -1,5 +1,7 @@
 This should be implemented using a clientside plugin, see https://github.com/owncloud/news/wiki/How-to-write-Plugins#clientside-plugin
 
+Take a look at the [share via mail plugin](https://github.com/cosenal/mailsharenewsplugin) if you want to check out a real world example plugin.
+
 After clicking a bookmarks icon button (first idea: simply copy the bookmarks app's icon) it should send a request to the bookmarks app looking like this:
 
 **POST /apps/bookmarks/bookmarks**
