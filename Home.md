@@ -34,7 +34,7 @@ Hints and descriptions how on how to implement it are included. If you need furt
 
 ## News API Documentation
 * [News app v1.2 API documentation](wiki/API-1.2)
-* [News app v2.0 API documentation](wiki/API-2.0) (draft phase)
+* [News app v2 API documentation](https://github.com/owncloud/news/tree/master/docs/api/v2) (draft phase)
 
 The following libraries can be used to use the News app API easily:
 * **Node.js**: 
