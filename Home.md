@@ -21,7 +21,7 @@ The News app uses a JSON format to display the feeds in the explore feed section
 # Developer Documentation
 
 ## Plugins 
-The News app provides a plugin interface for developers, see [How to write plugins](wiki/How-to-write-Plugins)
+The News app provides a plugin interface for developers, see [How to write plugins](https://github.com/owncloud/news/tree/master/docs/developer/plugins)
 
 Existing plugins include:
 * [Share an article via Mail](https://github.com/cosenal/mailsharenewsplugin) by [Alessandro Cosentino](https://github.com/cosenal/)
@@ -34,7 +34,7 @@ Hints and descriptions how on how to implement it are included. If you need furt
 
 ## News API Documentation
 * [News app v1.2 API documentation](wiki/API-1.2)
-* [News app v2 API documentation](https://github.com/owncloud/news/tree/master/docs/api/v2) (draft phase)
+* [News app v2 API documentation](https://github.com/owncloud/news/tree/master/docs/developer/external-api-v2) (draft phase)
 
 The following libraries can be used to use the News app API easily:
 * **Node.js**: 
