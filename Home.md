@@ -34,15 +34,7 @@ Hints and descriptions how on how to implement it are included. If you need furt
 
 ## News API Documentation
 * [News app v1.2 API documentation](wiki/API-1.2)
-* [News app v2 API documentation](https://github.com/owncloud/news/tree/master/docs/developer/external-api-v2) (draft phase)
 
 The following libraries can be used to use the News app API easily:
 * **Node.js**: 
  * [oc-news-js](https://github.com/icewind1991/oc-news-js)
-
-## Article enhancers
-This enables you to directly extract the article from the html page. Useful to enhance feeds that only provide a link to the article content by fetching the article content directly from the page
-* [Writing article enhancers](https://github.com/fguillot/picoFeed/blob/master/docs/grabber.markdown)
-* [Adding Custom CSS](wiki/Adding-Custom-CSS)
-
-**If you've written your own, please consider sending a pull request!**
